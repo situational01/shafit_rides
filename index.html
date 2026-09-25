@@ -1,2414 +1,3003 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
     <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
-    <link rel="shortcut icon" href="favicon_io/favicon.ico">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Shafit Rides – Premium executive transportation in Nairobi. Airport transfers, VIP chauffeur, corporate travel, group Rosa buses, and self-drive car hire.">
-    <title>Shafit Rides | Luxury Executive Transportation – Nairobi</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Playfair+Display:wght@400..700&family=DM+Sans:opsz,wght@9..40,300..700&display=swap" rel="stylesheet">
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="favicon_io/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="favicon_io/favicon-16x16.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="favicon_io/apple-touch-icon.png"
+    />
+    <link rel="shortcut icon" href="favicon_io/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shafit Rides â€“ Premium executive transportation in Nairobi. Airport transfers, VIP chauffeur, corporate travel, group Rosa buses, and self-drive car hire."
+    />
+    <title>Shafit Rides | Luxury Executive Transportation â€“ Nairobi</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Playfair+Display:wght@400..700&family=DM+Sans:opsz,wght@9..40,300..700&display=swap"
+      rel="stylesheet"
+    />
     <style>
-        /* --- GLOBAL RESET & OVERFLOW FIX --- */
-        * {
-            box-sizing: border-box;
+      /* --- GLOBAL RESET & OVERFLOW FIX --- */
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        max-width: 100%;
+        overflow-x: hidden !important;
+        margin: 0;
+        padding: 0;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+      .section-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 16px;
+        width: 100%;
+        overflow: hidden;
+      }
+      .about-grid,
+      .services-grid,
+      .car-hire-grid,
+      .fleet-grid,
+      .testimonials-grid,
+      .contact-grid,
+      .footer-grid {
+        width: 100%;
+        max-width: 100%;
+      }
+      .contact-info-item {
+        word-break: break-word;
+      }
+      .contact-info-item span {
+        display: inline-block;
+        max-width: 100%;
+      }
+      .hero-stats {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .top-bar .top-bar-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 12px;
+      }
+      .top-bar .top-bar-left {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .navbar .nav-container {
+        padding: 0 16px;
+        max-width: 100%;
+      }
+      .footer-container {
+        padding: 0 16px;
+        max-width: 100%;
+      }
+      .fleet-card {
+        max-width: 100%;
+      }
+      .hire-card {
+        max-width: 100%;
+      }
+      .hero,
+      .about,
+      .services,
+      .car-hire,
+      .fleet,
+      .testimonials,
+      .faq,
+      .contact,
+      .footer {
+        max-width: 100%;
+        overflow-x: hidden;
+      }
+      .contact-form input,
+      .contact-form select,
+      .contact-form textarea {
+        max-width: 100%;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+      }
+      @media (max-width: 768px) {
+        .contact-grid {
+          grid-template-columns: 1fr;
         }
-        html, body {
-            max-width: 100%;
-            overflow-x: hidden !important;
-            margin: 0;
-            padding: 0;
+        .about-grid {
+          grid-template-columns: 1fr;
         }
-        img {
-            max-width: 100%;
-            height: auto;
-            display: block;
+        .services-grid {
+          grid-template-columns: 1fr 1fr;
         }
-        .section-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 16px;
-            width: 100%;
-            overflow: hidden;
+        .car-hire-grid {
+          grid-template-columns: 1fr 1fr;
         }
-        .about-grid,
-        .services-grid,
-        .car-hire-grid,
-        .fleet-grid,
-        .testimonials-grid,
-        .contact-grid,
+        .fleet-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .testimonials-grid {
+          grid-template-columns: 1fr;
+        }
         .footer-grid {
-            width: 100%;
-            max-width: 100%;
+          grid-template-columns: 1fr 1fr;
         }
-        .contact-info-item {
-            word-break: break-word;
+      }
+      @media (max-width: 480px) {
+        .services-grid {
+          grid-template-columns: 1fr;
         }
-        .contact-info-item span {
-            display: inline-block;
-            max-width: 100%;
+        .car-hire-grid {
+          grid-template-columns: 1fr;
         }
-        .hero-stats {
-            flex-wrap: wrap;
-            justify-content: center;
+        .fleet-grid {
+          grid-template-columns: 1fr;
         }
-        .top-bar .top-bar-container {
-            flex-wrap: wrap;
-            justify-content: center;
-            padding: 0 12px;
+        .footer-grid {
+          grid-template-columns: 1fr;
         }
-        .top-bar .top-bar-left {
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-        .navbar .nav-container {
-            padding: 0 16px;
-            max-width: 100%;
-        }
-        .footer-container {
-            padding: 0 16px;
-            max-width: 100%;
-        }
-        .fleet-card {
-            max-width: 100%;
-        }
-        .hire-card {
-            max-width: 100%;
-        }
-        .hero,
-        .about,
-        .services,
-        .car-hire,
-        .fleet,
-        .testimonials,
-        .faq,
-        .contact,
-        .footer {
-            max-width: 100%;
-            overflow-x: hidden;
-        }
-        .contact-form input,
-        .contact-form select,
-        .contact-form textarea {
-            max-width: 100%;
-            width: 100%;
-            box-sizing: border-box;
+        .hero-buttons {
+          flex-direction: column;
+          align-items: center;
         }
         .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
+          grid-template-columns: 1fr;
         }
-        @media (max-width: 768px) {
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-            .about-grid {
-                grid-template-columns: 1fr;
-            }
-            .services-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-            .car-hire-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-            .fleet-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-            .testimonials-grid {
-                grid-template-columns: 1fr;
-            }
-            .footer-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-        @media (max-width: 480px) {
-            .services-grid {
-                grid-template-columns: 1fr;
-            }
-            .car-hire-grid {
-                grid-template-columns: 1fr;
-            }
-            .fleet-grid {
-                grid-template-columns: 1fr;
-            }
-            .footer-grid {
-                grid-template-columns: 1fr;
-            }
-            .hero-buttons {
-                flex-direction: column;
-                align-items: center;
-            }
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-        }
+      }
 
-        /* --- FIXED WHATSAPP BUTTON --- */
+      /* --- FIXED WHATSAPP BUTTON --- */
+      .whatsapp-float {
+        position: fixed !important;
+        bottom: 24px !important;
+        right: 24px !important;
+        z-index: 9999 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 60px !important;
+        height: 60px !important;
+        background: #25d366 !important;
+        color: #fff !important;
+        border-radius: 50% !important;
+        font-size: 32px !important;
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4) !important;
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease !important;
+        text-decoration: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+      }
+      .whatsapp-float:hover {
+        transform: scale(1.08) !important;
+        box-shadow: 0 6px 28px rgba(37, 211, 102, 0.55) !important;
+        color: #fff !important;
+      }
+      @media (max-width: 480px) {
         .whatsapp-float {
-            position: fixed !important;
-            bottom: 24px !important;
-            right: 24px !important;
-            z-index: 9999 !important;
-            display: flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            width: 60px !important;
-            height: 60px !important;
-            background: #25D366 !important;
-            color: #fff !important;
-            border-radius: 50% !important;
-            font-size: 32px !important;
-            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4) !important;
-            transition: transform 0.3s ease, box-shadow 0.3s ease !important;
-            text-decoration: none !important;
-            opacity: 1 !important;
-            visibility: visible !important;
-            pointer-events: auto !important;
+          width: 54px !important;
+          height: 54px !important;
+          font-size: 28px !important;
+          bottom: 16px !important;
+          right: 16px !important;
         }
-        .whatsapp-float:hover {
-            transform: scale(1.08) !important;
-            box-shadow: 0 6px 28px rgba(37, 211, 102, 0.55) !important;
-            color: #fff !important;
-        }
-        @media (max-width: 480px) {
-            .whatsapp-float {
-                width: 54px !important;
-                height: 54px !important;
-                font-size: 28px !important;
-                bottom: 16px !important;
-                right: 16px !important;
-            }
-        }
+      }
 
-        /* --- BOOK NOW NAV BUTTON --- */
-        .btn-book-nav {
-            display: inline-flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            background: #c8a76e !important;
-            color: #fff !important;
-            padding: 8px 20px !important;
-            border-radius: 8px !important;
-            font-weight: 600 !important;
-            font-size: 14px !important;
-            text-decoration: none !important;
-            transition: background 0.3s ease, transform 0.2s ease !important;
-            white-space: nowrap !important;
-            border: none !important;
-            cursor: pointer !important;
-            min-height: 40px !important;
-            line-height: 1 !important;
-        }
-        .btn-book-nav .btn-book-text {
-            display: inline !important;
-            font-size: inherit !important;
-            color: inherit !important;
-        }
-        .btn-book-nav:hover {
-            background: #b8964e !important;
-            transform: translateY(-1px) !important;
-            color: #fff !important;
-        }
+      /* --- BOOK NOW NAV BUTTON --- */
+      .btn-book-nav {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        background: #c8a76e !important;
+        color: #fff !important;
+        padding: 8px 20px !important;
+        border-radius: 8px !important;
+        font-weight: 600 !important;
+        font-size: 14px !important;
+        text-decoration: none !important;
+        transition:
+          background 0.3s ease,
+          transform 0.2s ease !important;
+        white-space: nowrap !important;
+        border: none !important;
+        cursor: pointer !important;
+        min-height: 40px !important;
+        line-height: 1 !important;
+      }
+      .btn-book-nav .btn-book-text {
+        display: inline !important;
+        font-size: inherit !important;
+        color: inherit !important;
+      }
+      .btn-book-nav:hover {
+        background: #b8964e !important;
+        transform: translateY(-1px) !important;
+        color: #fff !important;
+      }
 
-        /* --- NAVBAR MENU --- */
+      /* --- NAVBAR MENU --- */
+      .navbar .nav-menu {
+        display: flex !important;
+        align-items: center !important;
+        gap: 6px !important;
+        list-style: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        transition: all 0.3s ease !important;
+      }
+      .navbar .nav-menu .nav-link {
+        padding: 8px 14px !important;
+        font-size: 14px !important;
+        font-weight: 500 !important;
+        color: #1a1a2e !important;
+        text-decoration: none !important;
+        border-radius: 6px !important;
+        transition: all 0.3s ease !important;
+        white-space: nowrap !important;
+      }
+      .navbar .nav-menu .nav-link:hover,
+      .navbar .nav-menu .nav-link.active {
+        background: #f0f2f5 !important;
+        color: #c8a76e !important;
+      }
+
+      @media (max-width: 992px) {
         .navbar .nav-menu {
-            display: flex !important;
-            align-items: center !important;
-            gap: 6px !important;
-            list-style: none !important;
-            margin: 0 !important;
-            padding: 0 !important;
-            transition: all 0.3s ease !important;
+          position: fixed !important;
+          top: 0 !important;
+          left: 0 !important;
+          right: 0 !important;
+          bottom: 0 !important;
+          width: 100% !important;
+          height: 100vh !important;
+          background: rgba(255, 255, 255, 0.98) !important;
+          backdrop-filter: blur(8px) !important;
+          flex-direction: column !important;
+          justify-content: center !important;
+          align-items: center !important;
+          gap: 12px !important;
+          padding: 40px 24px !important;
+          transform: translateX(100%) !important;
+          opacity: 0 !important;
+          visibility: hidden !important;
+          pointer-events: none !important;
+          transition:
+            transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+            opacity 0.4s ease,
+            visibility 0.4s ease !important;
+          z-index: 999 !important;
+          overflow-y: auto !important;
+        }
+        .navbar .nav-menu.active {
+          transform: translateX(0) !important;
+          opacity: 1 !important;
+          visibility: visible !important;
+          pointer-events: all !important;
         }
         .navbar .nav-menu .nav-link {
-            padding: 8px 14px !important;
-            font-size: 14px !important;
-            font-weight: 500 !important;
-            color: #1a1a2e !important;
-            text-decoration: none !important;
-            border-radius: 6px !important;
-            transition: all 0.3s ease !important;
-            white-space: nowrap !important;
+          font-size: 20px !important;
+          padding: 12px 24px !important;
+          width: 100% !important;
+          max-width: 280px !important;
+          text-align: center !important;
+          white-space: normal !important;
+          border-radius: 10px !important;
         }
         .navbar .nav-menu .nav-link:hover,
         .navbar .nav-menu .nav-link.active {
-            background: #f0f2f5 !important;
-            color: #c8a76e !important;
+          background: #f5f0e8 !important;
+          color: #c8a76e !important;
+        }
+        .navbar .hamburger {
+          display: flex !important;
+          flex-direction: column !important;
+          gap: 5px !important;
+          background: none !important;
+          border: none !important;
+          cursor: pointer !important;
+          padding: 6px !important;
+          z-index: 1000 !important;
+          position: relative !important;
+        }
+        .navbar .hamburger .hamburger-line {
+          display: block !important;
+          width: 26px !important;
+          height: 2.5px !important;
+          background: #1a1a2e !important;
+          border-radius: 4px !important;
+          transition: all 0.3s ease !important;
+          transform-origin: center !important;
+        }
+        .navbar .hamburger.active .hamburger-line:nth-child(1) {
+          transform: translateY(7.5px) rotate(45deg) !important;
+        }
+        .navbar .hamburger.active .hamburger-line:nth-child(2) {
+          opacity: 0 !important;
+          transform: scaleX(0) !important;
+        }
+        .navbar .hamburger.active .hamburger-line:nth-child(3) {
+          transform: translateY(-7.5px) rotate(-45deg) !important;
+        }
+      }
+      @media (max-width: 480px) {
+        .navbar .nav-menu .nav-link {
+          font-size: 17px !important;
+          padding: 10px 20px !important;
+          max-width: 240px !important;
+        }
+        .navbar .hamburger .hamburger-line {
+          width: 22px !important;
+          height: 2px !important;
+        }
+        .navbar .hamburger.active .hamburger-line:nth-child(1) {
+          transform: translateY(6px) rotate(45deg) !important;
+        }
+        .navbar .hamburger.active .hamburger-line:nth-child(3) {
+          transform: translateY(-6px) rotate(-45deg) !important;
+        }
+      }
+
+      /* --- HERO BUTTONS --- */
+      .hero-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+        margin-top: 24px;
+      }
+      .hero-buttons .btn-primary,
+      .hero-buttons .btn-secondary {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 14px 32px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        white-space: nowrap;
+        width: auto;
+        min-width: 160px;
+        max-width: 260px;
+        flex: 0 1 auto;
+      }
+      .hero-buttons .btn-primary {
+        background: #c8a76e;
+        color: #fff;
+        border: none;
+      }
+      .hero-buttons .btn-primary:hover {
+        background: #b8964e;
+        transform: translateY(-2px);
+        color: #fff;
+      }
+      .hero-buttons .btn-secondary {
+        background: transparent;
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      .hero-buttons .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: #fff;
+        color: #fff;
+      }
+
+      /* --- STANDARD BUTTON (used in about, contact, etc.) --- */
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: #c8a76e;
+        color: #fff;
+        padding: 14px 32px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+        transition:
+          background 0.3s ease,
+          transform 0.2s ease;
+        border: none;
+        cursor: pointer;
+      }
+      .btn-primary:hover {
+        background: #b8964e;
+        transform: translateY(-2px);
+        color: #fff;
+      }
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: transparent;
+        color: #fff;
+        padding: 14px 28px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        transition: all 0.3s ease;
+      }
+      .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: #fff;
+        color: #fff;
+      }
+
+      /* --- INQUIRE BUTTONS --- */
+      .inquire-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 16px;
+        flex-wrap: wrap;
+      }
+      .inquire-actions .btn-inquire {
+        flex: 0 1 auto;
+        max-width: 180px;
+        min-width: 120px;
+        text-align: center;
+        padding: 9px 18px;
+        font-size: 14px;
+        font-weight: 500;
+        border-radius: 8px;
+        white-space: nowrap;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        background: #fff;
+        color: #1a1a2e;
+        border: 1px solid #e0e4ea;
+        text-decoration: none;
+      }
+      .inquire-actions .btn-inquire:hover {
+        background: #f0f2f5;
+        border-color: #c5cbd4;
+        transform: translateY(-1px);
+      }
+      .service-card .inquire-actions .btn-inquire {
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        color: #fff;
+      }
+      .service-card .inquire-actions .btn-inquire:hover {
+        background: rgba(255, 255, 255, 0.25);
+        border-color: rgba(255, 255, 255, 0.4);
+      }
+      .hire-card .inquire-actions .btn-inquire {
+        background: #f8f9fc;
+        border: 1px solid #e2e6ed;
+        color: #1a1a2e;
+      }
+      .hire-card .inquire-actions .btn-inquire:hover {
+        background: #edf0f5;
+        border-color: #c5ccd8;
+      }
+
+      /* --- CALL BUTTON --- */
+      .btn-call {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 0 18px;
+        height: 44px;
+        border-radius: 8px;
+        background: #25d366;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+        transition:
+          background 0.3s ease,
+          transform 0.2s ease;
+        border: none;
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .btn-call i {
+        font-size: 17px;
+      }
+      .btn-call .call-number {
+        display: inline;
+      }
+      .btn-call:hover {
+        background: #1da851;
+        transform: scale(1.02);
+        color: #fff;
+      }
+      .btn-call.phone-alt {
+        background: #1a73e8;
+      }
+      .btn-call.phone-alt:hover {
+        background: #1557b0;
+      }
+      .service-card .btn-call {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(4px);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        color: #fff;
+      }
+      .service-card .btn-call:hover {
+        background: #25d366;
+        border-color: #25d366;
+        color: #fff;
+      }
+      .service-card .btn-call.phone-alt:hover {
+        background: #1a73e8;
+        border-color: #1a73e8;
+      }
+      .hire-card .btn-call {
+        background: #e8ecf1;
+        color: #1a1a2e;
+      }
+      .hire-card .btn-call:hover {
+        background: #25d366;
+        color: #fff;
+      }
+      .hire-card .btn-call.phone-alt:hover {
+        background: #1a73e8;
+        color: #fff;
+      }
+
+      /* --- BACK TO TOP --- */
+      .back-to-top {
+        position: fixed !important;
+        bottom: 90px !important;
+        right: 24px !important;
+        z-index: 9998 !important;
+        width: 48px !important;
+        height: 48px !important;
+        border-radius: 50% !important;
+        background: #c8a76e !important;
+        color: #fff !important;
+        border: none !important;
+        font-size: 20px !important;
+        cursor: pointer !important;
+        box-shadow: 0 4px 16px rgba(200, 167, 110, 0.35) !important;
+        transition: all 0.3s ease !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        transform: translateY(12px) !important;
+      }
+      .back-to-top.show {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: translateY(0) !important;
+      }
+      .back-to-top:hover {
+        background: #b8964e !important;
+        transform: scale(1.06) !important;
+        color: #fff !important;
+      }
+
+      /* --- MOBILE - UNIFIED BUTTON SIZES (max-width: 768px) --- */
+      @media (max-width: 768px) {
+        .btn-book-nav {
+          padding: 6px 14px !important;
+          font-size: 12px !important;
+          min-height: 34px !important;
+          margin-right: 4px !important;
+          border-radius: 6px !important;
+        }
+        .btn-book-nav .btn-book-text {
+          font-size: 12px !important;
         }
 
-        @media (max-width: 992px) {
-            .navbar .nav-menu {
-                position: fixed !important;
-                top: 0 !important;
-                left: 0 !important;
-                right: 0 !important;
-                bottom: 0 !important;
-                width: 100% !important;
-                height: 100vh !important;
-                background: rgba(255, 255, 255, 0.98) !important;
-                backdrop-filter: blur(8px) !important;
-                flex-direction: column !important;
-                justify-content: center !important;
-                align-items: center !important;
-                gap: 12px !important;
-                padding: 40px 24px !important;
-                transform: translateX(100%) !important;
-                opacity: 0 !important;
-                visibility: hidden !important;
-                pointer-events: none !important;
-                transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.4s ease, visibility 0.4s ease !important;
-                z-index: 999 !important;
-                overflow-y: auto !important;
-            }
-            .navbar .nav-menu.active {
-                transform: translateX(0) !important;
-                opacity: 1 !important;
-                visibility: visible !important;
-                pointer-events: all !important;
-            }
-            .navbar .nav-menu .nav-link {
-                font-size: 20px !important;
-                padding: 12px 24px !important;
-                width: 100% !important;
-                max-width: 280px !important;
-                text-align: center !important;
-                white-space: normal !important;
-                border-radius: 10px !important;
-            }
-            .navbar .nav-menu .nav-link:hover,
-            .navbar .nav-menu .nav-link.active {
-                background: #f5f0e8 !important;
-                color: #c8a76e !important;
-            }
-            .navbar .hamburger {
-                display: flex !important;
-                flex-direction: column !important;
-                gap: 5px !important;
-                background: none !important;
-                border: none !important;
-                cursor: pointer !important;
-                padding: 6px !important;
-                z-index: 1000 !important;
-                position: relative !important;
-            }
-            .navbar .hamburger .hamburger-line {
-                display: block !important;
-                width: 26px !important;
-                height: 2.5px !important;
-                background: #1a1a2e !important;
-                border-radius: 4px !important;
-                transition: all 0.3s ease !important;
-                transform-origin: center !important;
-            }
-            .navbar .hamburger.active .hamburger-line:nth-child(1) {
-                transform: translateY(7.5px) rotate(45deg) !important;
-            }
-            .navbar .hamburger.active .hamburger-line:nth-child(2) {
-                opacity: 0 !important;
-                transform: scaleX(0) !important;
-            }
-            .navbar .hamburger.active .hamburger-line:nth-child(3) {
-                transform: translateY(-7.5px) rotate(-45deg) !important;
-            }
-        }
-        @media (max-width: 480px) {
-            .navbar .nav-menu .nav-link {
-                font-size: 17px !important;
-                padding: 10px 20px !important;
-                max-width: 240px !important;
-            }
-            .navbar .hamburger .hamburger-line {
-                width: 22px !important;
-                height: 2px !important;
-            }
-            .navbar .hamburger.active .hamburger-line:nth-child(1) {
-                transform: translateY(6px) rotate(45deg) !important;
-            }
-            .navbar .hamburger.active .hamburger-line:nth-child(3) {
-                transform: translateY(-6px) rotate(-45deg) !important;
-            }
-        }
-
-        /* --- HERO BUTTONS --- */
-        .hero-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            justify-content: center;
-            margin-top: 24px;
-        }
         .hero-buttons .btn-primary,
-        .hero-buttons .btn-secondary {
-            display: inline-flex !important;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            padding: 14px 32px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 16px;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            white-space: nowrap;
-            width: auto;
-            min-width: 160px;
-            max-width: 260px;
-            flex: 0 1 auto;
-        }
-        .hero-buttons .btn-primary {
-            background: #c8a76e;
-            color: #fff;
-            border: none;
-        }
-        .hero-buttons .btn-primary:hover {
-            background: #b8964e;
-            transform: translateY(-2px);
-            color: #fff;
-        }
-        .hero-buttons .btn-secondary {
-            background: transparent;
-            color: #fff;
-            border: 1px solid rgba(255,255,255,0.3);
-        }
-        .hero-buttons .btn-secondary:hover {
-            background: rgba(255,255,255,0.1);
-            border-color: #fff;
-            color: #fff;
-        }
-
-        /* --- STANDARD BUTTON (used in about, contact, etc.) --- */
+        .hero-buttons .btn-secondary,
         .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: #c8a76e;
-            color: #fff;
-            padding: 14px 32px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 16px;
-            text-decoration: none;
-            transition: background 0.3s ease, transform 0.2s ease;
-            border: none;
-            cursor: pointer;
-        }
-        .btn-primary:hover {
-            background: #b8964e;
-            transform: translateY(-2px);
-            color: #fff;
-        }
-        .btn-secondary {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: transparent;
-            color: #fff;
-            padding: 14px 28px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 16px;
-            text-decoration: none;
-            border: 1px solid rgba(255,255,255,0.3);
-            transition: all 0.3s ease;
-        }
-        .btn-secondary:hover {
-            background: rgba(255,255,255,0.1);
-            border-color: #fff;
-            color: #fff;
+          padding: 10px 20px !important;
+          font-size: 14px !important;
+          min-height: 40px !important;
+          border-radius: 6px !important;
         }
 
-        /* --- INQUIRE BUTTONS --- */
+        .btn-secondary {
+          padding: 10px 20px !important;
+          font-size: 14px !important;
+          min-height: 40px !important;
+          border-radius: 6px !important;
+        }
+
+        .about .btn-primary,
+        .contact .btn-primary.btn-submit {
+          padding: 10px 20px !important;
+          font-size: 14px !important;
+          min-height: 40px !important;
+          border-radius: 6px !important;
+        }
+
+        /* Inquire actions â€“ side by side with compact call button */
         .inquire-actions {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-top: 16px;
-            flex-wrap: wrap;
+          flex-wrap: nowrap !important;
+          gap: 8px !important;
         }
         .inquire-actions .btn-inquire {
-            flex: 0 1 auto;
-            max-width: 180px;
-            min-width: 120px;
-            text-align: center;
-            padding: 9px 18px;
-            font-size: 14px;
-            font-weight: 500;
-            border-radius: 8px;
-            white-space: nowrap;
-            transition: all 0.3s ease;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            background: #fff;
-            color: #1a1a2e;
-            border: 1px solid #e0e4ea;
-            text-decoration: none;
+          flex: 1 1 0 !important;
+          min-width: 0 !important;
+          max-width: none !important;
+          padding: 8px 12px !important;
+          font-size: 13px !important;
+          min-height: 38px !important;
+          border-radius: 6px !important;
+          white-space: nowrap !important;
+          overflow: hidden !important;
+          text-overflow: ellipsis !important;
         }
-        .inquire-actions .btn-inquire:hover {
-            background: #f0f2f5;
-            border-color: #c5cbd4;
-            transform: translateY(-1px);
-        }
-        .service-card .inquire-actions .btn-inquire {
-            background: rgba(255,255,255,0.12);
-            border: 1px solid rgba(255,255,255,0.25);
-            color: #fff;
-        }
-        .service-card .inquire-actions .btn-inquire:hover {
-            background: rgba(255,255,255,0.25);
-            border-color: rgba(255,255,255,0.4);
-        }
-        .hire-card .inquire-actions .btn-inquire {
-            background: #f8f9fc;
-            border: 1px solid #e2e6ed;
-            color: #1a1a2e;
-        }
-        .hire-card .inquire-actions .btn-inquire:hover {
-            background: #edf0f5;
-            border-color: #c5ccd8;
-        }
-
-        /* --- CALL BUTTON --- */
         .btn-call {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            padding: 0 18px;
-            height: 44px;
-            border-radius: 8px;
-            background: #25D366;
-            color: #fff;
-            font-size: 14px;
-            font-weight: 500;
-            text-decoration: none;
-            transition: background 0.3s ease, transform 0.2s ease;
-            border: none;
-            cursor: pointer;
-            white-space: nowrap;
-            flex-shrink: 0;
+          flex: 0 0 38px !important;
+          width: 38px !important;
+          height: 38px !important;
+          border-radius: 50% !important;
+          padding: 0 !important;
+          justify-content: center !important;
+          font-size: 0 !important;
         }
         .btn-call i {
-            font-size: 17px;
+          font-size: 16px !important;
+          margin: 0 !important;
         }
         .btn-call .call-number {
-            display: inline;
+          display: none !important;
         }
-        .btn-call:hover {
-            background: #1da851;
-            transform: scale(1.02);
-            color: #fff;
-        }
-        .btn-call.phone-alt {
-            background: #1a73e8;
-        }
-        .btn-call.phone-alt:hover {
-            background: #1557b0;
-        }
-        .service-card .btn-call {
-            background: rgba(255,255,255,0.15);
-            backdrop-filter: blur(4px);
-            border: 1px solid rgba(255,255,255,0.25);
-            color: #fff;
-        }
-        .service-card .btn-call:hover {
-            background: #25D366;
-            border-color: #25D366;
-            color: #fff;
-        }
-        .service-card .btn-call.phone-alt:hover {
-            background: #1a73e8;
-            border-color: #1a73e8;
-        }
+        .service-card .btn-call,
         .hire-card .btn-call {
-            background: #e8ecf1;
-            color: #1a1a2e;
+          flex: 0 0 38px !important;
+          width: 38px !important;
+          height: 38px !important;
+          border-radius: 50% !important;
+          padding: 0 !important;
+          font-size: 0 !important;
         }
-        .hire-card .btn-call:hover {
-            background: #25D366;
-            color: #fff;
-        }
-        .hire-card .btn-call.phone-alt:hover {
-            background: #1a73e8;
-            color: #fff;
-        }
-
-        /* --- BACK TO TOP --- */
-        .back-to-top {
-            position: fixed !important;
-            bottom: 90px !important;
-            right: 24px !important;
-            z-index: 9998 !important;
-            width: 48px !important;
-            height: 48px !important;
-            border-radius: 50% !important;
-            background: #c8a76e !important;
-            color: #fff !important;
-            border: none !important;
-            font-size: 20px !important;
-            cursor: pointer !important;
-            box-shadow: 0 4px 16px rgba(200,167,110,0.35) !important;
-            transition: all 0.3s ease !important;
-            display: flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            opacity: 0 !important;
-            visibility: hidden !important;
-            transform: translateY(12px) !important;
-        }
-        .back-to-top.show {
-            opacity: 1 !important;
-            visibility: visible !important;
-            transform: translateY(0) !important;
-        }
-        .back-to-top:hover {
-            background: #b8964e !important;
-            transform: scale(1.06) !important;
-            color: #fff !important;
-        }
-
-        /* --- MOBILE - UNIFIED BUTTON SIZES (max-width: 768px) --- */
-        @media (max-width: 768px) {
-            .btn-book-nav {
-                padding: 6px 14px !important;
-                font-size: 12px !important;
-                min-height: 34px !important;
-                margin-right: 4px !important;
-                border-radius: 6px !important;
-            }
-            .btn-book-nav .btn-book-text {
-                font-size: 12px !important;
-            }
-
-            .hero-buttons .btn-primary,
-            .hero-buttons .btn-secondary,
-            .btn-primary {
-                padding: 10px 20px !important;
-                font-size: 14px !important;
-                min-height: 40px !important;
-                border-radius: 6px !important;
-            }
-
-            .btn-secondary {
-                padding: 10px 20px !important;
-                font-size: 14px !important;
-                min-height: 40px !important;
-                border-radius: 6px !important;
-            }
-
-            .about .btn-primary,
-            .contact .btn-primary.btn-submit {
-                padding: 10px 20px !important;
-                font-size: 14px !important;
-                min-height: 40px !important;
-                border-radius: 6px !important;
-            }
-
-            /* Inquire actions – side by side with compact call button */
-            .inquire-actions {
-                flex-wrap: nowrap !important;
-                gap: 8px !important;
-            }
-            .inquire-actions .btn-inquire {
-                flex: 1 1 0 !important;
-                min-width: 0 !important;
-                max-width: none !important;
-                padding: 8px 12px !important;
-                font-size: 13px !important;
-                min-height: 38px !important;
-                border-radius: 6px !important;
-                white-space: nowrap !important;
-                overflow: hidden !important;
-                text-overflow: ellipsis !important;
-            }
-            .btn-call {
-                flex: 0 0 38px !important;
-                width: 38px !important;
-                height: 38px !important;
-                border-radius: 50% !important;
-                padding: 0 !important;
-                justify-content: center !important;
-                font-size: 0 !important;
-            }
-            .btn-call i {
-                font-size: 16px !important;
-                margin: 0 !important;
-            }
-            .btn-call .call-number {
-                display: none !important;
-            }
-            .service-card .btn-call,
-            .hire-card .btn-call {
-                flex: 0 0 38px !important;
-                width: 38px !important;
-                height: 38px !important;
-                border-radius: 50% !important;
-                padding: 0 !important;
-                font-size: 0 !important;
-            }
-            .service-card .btn-call i,
-            .hire-card .btn-call i {
-                font-size: 16px !important;
-                margin: 0 !important;
-            }
-        }
-
-        /* --- MOBILE PORTRAIT - EVEN SMALLER (max-width: 480px) --- */
-        @media (max-width: 480px) {
-            .btn-book-nav {
-                padding: 5px 10px !important;
-                font-size: 10px !important;
-                min-height: 28px !important;
-                border-radius: 5px !important;
-            }
-            .btn-book-nav .btn-book-text {
-                font-size: 10px !important;
-            }
-
-            .hero-buttons .btn-primary,
-            .hero-buttons .btn-secondary,
-            .btn-primary {
-                padding: 8px 16px !important;
-                font-size: 13px !important;
-                min-height: 36px !important;
-                border-radius: 5px !important;
-                min-width: 120px !important;
-                max-width: 100% !important;
-                flex: 1 1 100% !important;
-            }
-
-            .btn-secondary {
-                padding: 8px 16px !important;
-                font-size: 13px !important;
-                min-height: 36px !important;
-                border-radius: 5px !important;
-            }
-
-            .about .btn-primary,
-            .contact .btn-primary.btn-submit {
-                padding: 8px 16px !important;
-                font-size: 13px !important;
-                min-height: 36px !important;
-                border-radius: 5px !important;
-                width: 100% !important;
-                justify-content: center !important;
-            }
-
-            .inquire-actions {
-                gap: 6px !important;
-                margin-top: 10px !important;
-            }
-            .inquire-actions .btn-inquire {
-                padding: 6px 10px !important;
-                font-size: 12px !important;
-                min-height: 34px !important;
-                border-radius: 5px !important;
-            }
-            .btn-call {
-                flex: 0 0 34px !important;
-                width: 34px !important;
-                height: 34px !important;
-            }
-            .btn-call i {
-                font-size: 14px !important;
-            }
-            .service-card .btn-call,
-            .hire-card .btn-call {
-                flex: 0 0 34px !important;
-                width: 34px !important;
-                height: 34px !important;
-            }
-            .service-card .btn-call i,
-            .hire-card .btn-call i {
-                font-size: 14px !important;
-            }
-
-            .hero-buttons {
-                gap: 10px !important;
-            }
-
-            .hero-stats {
-                gap: 12px !important;
-            }
-            .stat-number {
-                font-size: 18px !important;
-            }
-            .stat-label {
-                font-size: 11px !important;
-            }
-
-            .newsletter-form button {
-                padding: 8px 14px !important;
-                font-size: 13px !important;
-                min-height: 34px !important;
-            }
-            .newsletter-form input {
-                padding: 8px 12px !important;
-                font-size: 13px !important;
-                min-height: 34px !important;
-            }
-
-            /* Reduce hire card sizes on mobile */
-            .hire-card-image {
-                height: 120px !important;
-            }
-            .hire-card-body {
-                padding: 14px !important;
-            }
-            .hire-card-title {
-                font-size: 16px !important;
-            }
-            .hire-card-desc {
-                font-size: 13px !important;
-            }
-            .hire-detail {
-                font-size: 12px !important;
-            }
-            .hire-price {
-                font-size: 17px !important;
-            }
-            .hire-badge {
-                font-size: 10px !important;
-                padding: 2px 10px !important;
-            }
-        }
-
-        /* --- VERY SMALL SCREENS (max-width: 360px) --- */
-        @media (max-width: 360px) {
-            .btn-book-nav {
-                padding: 4px 8px !important;
-                font-size: 9px !important;
-                min-height: 24px !important;
-            }
-            .btn-book-nav .btn-book-text {
-                font-size: 9px !important;
-            }
-
-            .hero-buttons .btn-primary,
-            .hero-buttons .btn-secondary,
-            .btn-primary,
-            .btn-secondary {
-                padding: 6px 12px !important;
-                font-size: 12px !important;
-                min-height: 32px !important;
-                border-radius: 4px !important;
-            }
-
-            .inquire-actions .btn-inquire {
-                padding: 5px 8px !important;
-                font-size: 11px !important;
-                min-height: 30px !important;
-                border-radius: 4px !important;
-            }
-            .btn-call {
-                flex: 0 0 30px !important;
-                width: 30px !important;
-                height: 30px !important;
-            }
-            .btn-call i {
-                font-size: 12px !important;
-            }
-            .service-card .btn-call,
-            .hire-card .btn-call {
-                flex: 0 0 30px !important;
-                width: 30px !important;
-                height: 30px !important;
-            }
-            .service-card .btn-call i,
-            .hire-card .btn-call i {
-                font-size: 12px !important;
-            }
-
-            .about .btn-primary,
-            .contact .btn-primary.btn-submit {
-                padding: 6px 12px !important;
-                font-size: 12px !important;
-                min-height: 32px !important;
-            }
-        }
-
-        /* --- HIRE CARDS - REDUCED SIZE --- */
-        .hire-card-image {
-            height: 140px;
-        }
-        .hire-card-body {
-            padding: 16px;
-        }
-        .hire-card-title {
-            font-size: 16px;
-            margin-bottom: 4px;
-        }
-        .hire-card-desc {
-            font-size: 13px;
-            margin-bottom: 10px;
-        }
-        .hire-card-details {
-            gap: 8px;
-            margin-bottom: 10px;
-        }
-        .hire-detail {
-            font-size: 12px;
-        }
-        .hire-detail i {
-            width: 14px;
-        }
-        .hire-card-pricing {
-            margin-bottom: 10px;
-        }
-        .hire-price {
-            font-size: 18px;
-        }
-        .hire-period {
-            font-size: 13px;
-        }
-        .hire-badge {
-            font-size: 10px;
-            padding: 2px 10px;
-            top: 8px;
-            left: 8px;
-        }
-        .hire-badge-new {
-            background: #1a73e8;
-        }
-        .hire-card .inquire-actions {
-            margin-top: 10px;
-            gap: 8px;
-        }
-        .hire-card .inquire-actions .btn-inquire {
-            padding: 6px 14px;
-            font-size: 13px;
-            min-height: 34px;
-        }
-        .hire-card .btn-call {
-            height: 34px;
-            width: 34px;
-            padding: 0;
-            font-size: 0;
-            border-radius: 50%;
-        }
+        .service-card .btn-call i,
         .hire-card .btn-call i {
-            font-size: 14px;
-            margin: 0;
+          font-size: 16px !important;
+          margin: 0 !important;
         }
-        .hire-card .btn-call .call-number {
-            display: none;
+      }
+
+      /* --- MOBILE PORTRAIT - EVEN SMALLER (max-width: 480px) --- */
+      @media (max-width: 480px) {
+        .btn-book-nav {
+          padding: 5px 10px !important;
+          font-size: 10px !important;
+          min-height: 28px !important;
+          border-radius: 5px !important;
         }
-        @media (min-width: 769px) {
-            .hire-card .btn-call {
-                font-size: 13px;
-                padding: 0 14px;
-                width: auto;
-                height: 34px;
-                border-radius: 6px;
-            }
-            .hire-card .btn-call .call-number {
-                display: inline;
-            }
-            .hire-card .btn-call i {
-                font-size: 14px;
-                margin-right: 4px;
-            }
+        .btn-book-nav .btn-book-text {
+          font-size: 10px !important;
         }
 
-        /* --- CONTACT INFO - NATURAL, HUMAN-LIKE STYLING --- */
-        .contact-info-list {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-            margin-top: 16px;
-        }
-        .contact-info-item {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            text-decoration: none;
-            color: inherit;
-            padding: 6px 0;
-            font-size: 15px;
-            line-height: 1.5;
-            border-bottom: 1px solid rgba(255,255,255,0.06);
-        }
-        .contact-info-item:last-child {
-            border-bottom: none;
-        }
-        .contact-info-item .contact-icon {
-            flex-shrink: 0;
-            width: 18px;
-            text-align: center;
-            color: rgba(255,255,255,0.5);
-            font-size: 15px;
-            transition: color 0.3s ease;
-        }
-        .contact-info-item:hover .contact-icon {
-            color: #c8a76e;
-        }
-        .contact-info-item div {
-            display: flex;
-            flex-direction: column;
-            flex: 1;
-        }
-        .contact-info-item strong {
-            font-weight: 500;
-            font-size: 13px;
-            color: rgba(255,255,255,0.5);
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-        }
-        .contact-info-item span {
-            color: rgba(255,255,255,0.85);
-            font-size: 15px;
-            word-break: break-word;
-        }
-        .contact-info-item a {
-            text-decoration: none;
-            color: inherit;
-        }
-        .contact-info-item a:hover {
-            color: #c8a76e;
-        }
-        .whatsapp-icon {
-            color: #25D366 !important;
-        }
-        .contact-info-item:hover .whatsapp-icon {
-            color: #25D366 !important;
+        .hero-buttons .btn-primary,
+        .hero-buttons .btn-secondary,
+        .btn-primary {
+          padding: 8px 16px !important;
+          font-size: 13px !important;
+          min-height: 36px !important;
+          border-radius: 5px !important;
+          min-width: 120px !important;
+          max-width: 100% !important;
+          flex: 1 1 100% !important;
         }
 
-        /* --- FOOTER - NATURAL, HUMAN-LIKE STYLING --- */
-        .footer {
-            background: #0a0a0a;
-            color: rgba(255,255,255,0.7);
-            padding: 48px 0 24px;
-            border-top: 1px solid rgba(255,255,255,0.06);
-        }
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1.5fr;
-            gap: 32px;
-            margin-bottom: 32px;
-        }
-        .footer-brand p {
-            margin: 12px 0 16px;
-            font-size: 14px;
-            line-height: 1.7;
-            color: rgba(255,255,255,0.55);
-        }
-        .footer-socials {
-            display: flex;
-            gap: 8px;
-        }
-        .footer-socials a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 38px;
-            height: 38px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.06);
-            color: rgba(255,255,255,0.5);
-            transition: all 0.3s ease;
-            text-decoration: none;
-            font-size: 15px;
-        }
-        .footer-socials a:hover {
-            background: rgba(200,167,110,0.15);
-            color: #c8a76e;
-            transform: translateY(-2px);
-        }
-        .footer-links h4 {
-            color: #fff;
-            font-size: 14px;
-            font-weight: 600;
-            margin-bottom: 14px;
-            letter-spacing: 0.04em;
-        }
-        .footer-links ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-        .footer-links ul li {
-            margin-bottom: 6px;
-        }
-        .footer-links ul li a {
-            color: rgba(255,255,255,0.5);
-            text-decoration: none;
-            font-size: 14px;
-            transition: color 0.3s ease;
-        }
-        .footer-links ul li a:hover {
-            color: #c8a76e;
-        }
-        .footer-newsletter p {
-            font-size: 14px;
-            color: rgba(255,255,255,0.5);
-            margin-bottom: 12px;
-        }
-        .newsletter-form {
-            display: flex;
-            gap: 6px;
-        }
-        .newsletter-form input {
-            flex: 1;
-            padding: 8px 12px;
-            border-radius: 6px;
-            border: 1px solid rgba(255,255,255,0.12);
-            background: rgba(255,255,255,0.04);
-            color: #fff;
-            font-size: 14px;
-            min-width: 0;
-            transition: border-color 0.3s ease;
-        }
-        .newsletter-form input::placeholder {
-            color: rgba(255,255,255,0.3);
-        }
-        .newsletter-form input:focus {
-            outline: none;
-            border-color: #c8a76e;
-        }
-        .newsletter-form button {
-            padding: 8px 14px;
-            border-radius: 6px;
-            border: none;
-            background: #c8a76e;
-            color: #fff;
-            cursor: pointer;
-            transition: background 0.3s ease;
-            flex-shrink: 0;
-            font-size: 14px;
-        }
-        .newsletter-form button:hover {
-            background: #b8964e;
-        }
-        .footer-bottom {
-            border-top: 1px solid rgba(255,255,255,0.06);
-            padding-top: 20px;
-            text-align: center;
-            font-size: 13px;
-            color: rgba(255,255,255,0.3);
-        }
-        .footer-bottom span {
-            color: rgba(255,255,255,0.4);
+        .btn-secondary {
+          padding: 8px 16px !important;
+          font-size: 13px !important;
+          min-height: 36px !important;
+          border-radius: 5px !important;
         }
 
-        @media (max-width: 992px) {
-            .footer-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-        @media (max-width: 480px) {
-            .footer-grid {
-                grid-template-columns: 1fr;
-            }
-            .newsletter-form {
-                flex-wrap: wrap;
-            }
-            .newsletter-form input {
-                flex: 1 1 100%;
-            }
+        .about .btn-primary,
+        .contact .btn-primary.btn-submit {
+          padding: 8px 16px !important;
+          font-size: 13px !important;
+          min-height: 36px !important;
+          border-radius: 5px !important;
+          width: 100% !important;
+          justify-content: center !important;
         }
 
-        /* --- OTHER STYLES (preserved) --- */
-        .text-accent { color: #c8a76e; }
-        .section-tag {
-            display: inline-block;
-            font-size: 13px;
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: #c8a76e;
-            margin-bottom: 10px;
+        .inquire-actions {
+          gap: 6px !important;
+          margin-top: 10px !important;
         }
-        .section-title {
-            font-size: clamp(28px, 4vw, 42px);
-            font-weight: 700;
-            line-height: 1.2;
-            margin-bottom: 16px;
+        .inquire-actions .btn-inquire {
+          padding: 6px 10px !important;
+          font-size: 12px !important;
+          min-height: 34px !important;
+          border-radius: 5px !important;
         }
-        .section-description {
-            font-size: 16px;
-            color: #6b7280;
-            max-width: 580px;
-            margin: 0 auto 40px;
-            line-height: 1.6;
+        .btn-call {
+          flex: 0 0 34px !important;
+          width: 34px !important;
+          height: 34px !important;
         }
-        .section-header {
-            text-align: center;
-            margin-bottom: 48px;
+        .btn-call i {
+          font-size: 14px !important;
         }
-
-        .top-bar .top-bar-container {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 16px;
-            flex-wrap: wrap;
+        .service-card .btn-call,
+        .hire-card .btn-call {
+          flex: 0 0 34px !important;
+          width: 34px !important;
+          height: 34px !important;
         }
-        .top-bar .top-bar-left {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-        .top-bar .top-bar-link {
-            color: rgba(255,255,255,0.85);
-            text-decoration: none;
-            font-size: 13px;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            transition: color 0.3s ease;
-        }
-        .top-bar .top-bar-link:hover { color: #fff; }
-        .top-bar .top-bar-divider { color: rgba(255,255,255,0.25); }
-        .top-bar .top-bar-right {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .top-bar .top-bar-text {
-            color: rgba(255,255,255,0.7);
-            font-size: 13px;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-        }
-        .hide-mobile { display: inline; }
-        @media (max-width: 768px) {
-            .top-bar .top-bar-container { padding: 0 12px; justify-content: center; }
-            .top-bar .top-bar-left { gap: 6px; justify-content: center; width: 100%; }
-            .top-bar .top-bar-link { font-size: 11px; }
-            .top-bar .top-bar-right { display: none; }
-            .hide-mobile { display: none; }
+        .service-card .btn-call i,
+        .hire-card .btn-call i {
+          font-size: 14px !important;
         }
 
-        .navbar .nav-container {
-            display: flex !important;
-            align-items: center !important;
-            justify-content: space-between !important;
-            max-width: 1200px !important;
-            margin: 0 auto !important;
-            padding: 0 16px !important;
-            width: 100% !important;
-            position: relative !important;
-        }
-        .navbar .nav-actions {
-            display: flex !important;
-            align-items: center !important;
-            gap: 10px !important;
-            flex-shrink: 0 !important;
-        }
-        .nav-logo-img {
-            height: 40px;
-            width: auto;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
-        }
-        @media (max-width: 768px) {
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* Service cards */
-        .service-card {
-            background-size: cover;
-            background-position: center;
-            border-radius: 12px;
-            overflow: hidden;
-            position: relative;
-            min-height: 280px;
-        }
-        .service-card-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0.2));
-            z-index: 1;
-        }
-        .service-card-content {
-            position: relative;
-            z-index: 2;
-            padding: 24px;
-            color: #fff;
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-            justify-content: flex-end;
-        }
-        .service-card-title {
-            font-size: 22px;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-        .service-card-description {
-            font-size: 14px;
-            opacity: 0.9;
-            margin-bottom: 12px;
-            line-height: 1.5;
-        }
-        .service-card-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-            margin-bottom: 12px;
-        }
-        .service-card-tags span {
-            background: rgba(255,255,255,0.2);
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 11px;
-            font-weight: 500;
-            backdrop-filter: blur(4px);
-        }
-
-        /* Hire cards */
-        .hire-card {
-            background: #fff;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .hire-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
-        }
-        .hire-card-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        /* Fleet */
-        .fleet-card {
-            background: #fff;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
-        }
-        .fleet-card-image {
-            height: 200px;
-            overflow: hidden;
-        }
-        .fleet-card-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        .fleet-card-body {
-            padding: 20px;
-        }
-        .fleet-card-title {
-            font-size: 18px;
-            font-weight: 700;
-            margin-bottom: 6px;
-        }
-        .fleet-card-desc {
-            font-size: 14px;
-            color: #6b7280;
-            margin-bottom: 12px;
-        }
-        .fleet-features {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-        .fleet-features li {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 13px;
-            color: #4b5563;
-        }
-        .fleet-features li i {
-            color: #c8a76e;
-        }
-
-        .safety-commitment {
-            margin-top: 40px;
-        }
-        .safety-card {
-            background: #f8f9fc;
-            padding: 32px;
-            border-radius: 12px;
-            text-align: center;
-        }
-        .safety-icon {
-            font-size: 40px;
-            color: #c8a76e;
-            margin-bottom: 16px;
-        }
-        .safety-card h3 {
-            font-size: 22px;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-        .safety-card p {
-            color: #6b7280;
-            max-width: 600px;
-            margin: 0 auto 16px;
-        }
-        .safety-list {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 16px 24px;
-        }
-        .safety-list span {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 14px;
-            color: #4b5563;
-        }
-        .safety-list span i {
-            color: #c8a76e;
-        }
-
-        .testimonial-card {
-            background: #fff;
-            padding: 24px;
-            border-radius: 12px;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-        }
-        .testimonial-stars {
-            color: #f59e0b;
-            margin-bottom: 12px;
-        }
-        .testimonial-text {
-            font-size: 15px;
-            line-height: 1.6;
-            color: #1a1a2e;
-            margin-bottom: 16px;
-        }
-        .testimonial-author {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-        .author-avatar {
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            background: #c8a76e;
-            color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 600;
-            font-size: 16px;
-        }
-        .testimonial-author strong {
-            display: block;
-            font-weight: 600;
-        }
-        .testimonial-author span {
-            font-size: 13px;
-            color: #6b7280;
-        }
-
-        .faq-item {
-            border-bottom: 1px solid #e5e7eb;
-            padding: 12px 0;
-        }
-        .faq-question {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            width: 100%;
-            background: none;
-            border: none;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            padding: 8px 0;
-            text-align: left;
-            color: #1a1a2e;
-        }
-        .faq-question i {
-            transition: transform 0.3s ease;
-            font-size: 18px;
-            color: #c8a76e;
-        }
-        .faq-question[aria-expanded="true"] i {
-            transform: rotate(45deg);
-        }
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.4s ease, padding 0.3s ease;
-        }
-        .faq-answer p {
-            padding: 8px 0 12px;
-            color: #6b7280;
-            line-height: 1.6;
-            margin: 0;
-        }
-        .faq-question[aria-expanded="true"] + .faq-answer {
-            max-height: 200px;
-        }
-
-        .footer {
-            background: #1a1a2e;
-            color: rgba(255,255,255,0.8);
-            padding: 48px 0 24px;
-        }
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1.5fr;
-            gap: 30px;
-            margin-bottom: 32px;
-        }
-        .footer-brand p {
-            margin: 12px 0 16px;
-            font-size: 14px;
-            line-height: 1.6;
-        }
-        .footer-socials {
-            display: flex;
-            gap: 12px;
-        }
-        .footer-socials a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.1);
-            color: #fff;
-            transition: background 0.3s ease, transform 0.2s ease;
-            text-decoration: none;
-        }
-        .footer-socials a:hover {
-            background: #c8a76e;
-            transform: translateY(-2px);
-        }
-        .footer-links h4 {
-            color: #fff;
-            font-size: 16px;
-            font-weight: 600;
-            margin-bottom: 16px;
-        }
-        .footer-links ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-        .footer-links ul li {
-            margin-bottom: 8px;
-        }
-        .footer-links ul li a {
-            color: rgba(255,255,255,0.7);
-            text-decoration: none;
-            font-size: 14px;
-            transition: color 0.3s ease;
-        }
-        .footer-links ul li a:hover {
-            color: #c8a76e;
-        }
-        .footer-newsletter p {
-            font-size: 14px;
-            margin-bottom: 12px;
-        }
-        .newsletter-form {
-            display: flex;
-            gap: 8px;
-        }
-        .newsletter-form input {
-            flex: 1;
-            padding: 10px 14px;
-            border-radius: 8px;
-            border: 1px solid rgba(255,255,255,0.2);
-            background: rgba(255,255,255,0.05);
-            color: #fff;
-            font-size: 14px;
-            min-width: 0;
-        }
-        .newsletter-form input::placeholder {
-            color: rgba(255,255,255,0.4);
-        }
-        .newsletter-form button {
-            padding: 10px 16px;
-            border-radius: 8px;
-            border: none;
-            background: #c8a76e;
-            color: #fff;
-            cursor: pointer;
-            transition: background 0.3s ease;
-            flex-shrink: 0;
-        }
-        .newsletter-form button:hover {
-            background: #b8964e;
-        }
-        .footer-bottom {
-            border-top: 1px solid rgba(255,255,255,0.1);
-            padding-top: 20px;
-            text-align: center;
-            font-size: 14px;
-            color: rgba(255,255,255,0.5);
-        }
-
-        @media (max-width: 992px) {
-            .footer-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-        @media (max-width: 480px) {
-            .footer-grid {
-                grid-template-columns: 1fr;
-            }
-            .newsletter-form {
-                flex-wrap: wrap;
-            }
-            .newsletter-form input {
-                flex: 1 1 100%;
-            }
+        .hero-buttons {
+          gap: 10px !important;
         }
 
         .hero-stats {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            margin-top: 32px;
-        }
-        .hero-stat {
-            text-align: center;
-            color: #fff;
+          gap: 12px !important;
         }
         .stat-number {
-            display: block;
-            font-size: 28px;
-            font-weight: 700;
+          font-size: 18px !important;
         }
         .stat-label {
-            font-size: 14px;
-            opacity: 0.8;
-        }
-        @media (max-width: 480px) {
-            .hero-stats {
-                gap: 20px;
-                flex-wrap: wrap;
-            }
-            .stat-number {
-                font-size: 22px;
-            }
+          font-size: 11px !important;
         }
 
-        /* About grid */
+        .newsletter-form button {
+          padding: 8px 14px !important;
+          font-size: 13px !important;
+          min-height: 34px !important;
+        }
+        .newsletter-form input {
+          padding: 8px 12px !important;
+          font-size: 13px !important;
+          min-height: 34px !important;
+        }
+
+        /* Reduce hire card sizes on mobile */
+        .hire-card-image {
+          height: 120px !important;
+        }
+        .hire-card-body {
+          padding: 14px !important;
+        }
+        .hire-card-title {
+          font-size: 16px !important;
+        }
+        .hire-card-desc {
+          font-size: 13px !important;
+        }
+        .hire-detail {
+          font-size: 12px !important;
+        }
+        .hire-price {
+          font-size: 17px !important;
+        }
+        .hire-badge {
+          font-size: 10px !important;
+          padding: 2px 10px !important;
+        }
+      }
+
+      /* --- VERY SMALL SCREENS (max-width: 360px) --- */
+      @media (max-width: 360px) {
+        .btn-book-nav {
+          padding: 4px 8px !important;
+          font-size: 9px !important;
+          min-height: 24px !important;
+        }
+        .btn-book-nav .btn-book-text {
+          font-size: 9px !important;
+        }
+
+        .hero-buttons .btn-primary,
+        .hero-buttons .btn-secondary,
+        .btn-primary,
+        .btn-secondary {
+          padding: 6px 12px !important;
+          font-size: 12px !important;
+          min-height: 32px !important;
+          border-radius: 4px !important;
+        }
+
+        .inquire-actions .btn-inquire {
+          padding: 5px 8px !important;
+          font-size: 11px !important;
+          min-height: 30px !important;
+          border-radius: 4px !important;
+        }
+        .btn-call {
+          flex: 0 0 30px !important;
+          width: 30px !important;
+          height: 30px !important;
+        }
+        .btn-call i {
+          font-size: 12px !important;
+        }
+        .service-card .btn-call,
+        .hire-card .btn-call {
+          flex: 0 0 30px !important;
+          width: 30px !important;
+          height: 30px !important;
+        }
+        .service-card .btn-call i,
+        .hire-card .btn-call i {
+          font-size: 12px !important;
+        }
+
+        .about .btn-primary,
+        .contact .btn-primary.btn-submit {
+          padding: 6px 12px !important;
+          font-size: 12px !important;
+          min-height: 32px !important;
+        }
+      }
+
+      /* --- HIRE CARDS - REDUCED SIZE --- */
+      .hire-card-image {
+        height: 140px;
+      }
+      .hire-card-body {
+        padding: 16px;
+      }
+      .hire-card-title {
+        font-size: 16px;
+        margin-bottom: 4px;
+      }
+      .hire-card-desc {
+        font-size: 13px;
+        margin-bottom: 10px;
+      }
+      .hire-card-details {
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      .hire-detail {
+        font-size: 12px;
+      }
+      .hire-detail i {
+        width: 14px;
+      }
+      .hire-card-pricing {
+        margin-bottom: 10px;
+      }
+      .hire-price {
+        font-size: 18px;
+      }
+      .hire-period {
+        font-size: 13px;
+      }
+      .hire-badge {
+        font-size: 10px;
+        padding: 2px 10px;
+        top: 8px;
+        left: 8px;
+      }
+      .hire-badge-new {
+        background: #1a73e8;
+      }
+      .hire-card .inquire-actions {
+        margin-top: 10px;
+        gap: 8px;
+      }
+      .hire-card .inquire-actions .btn-inquire {
+        padding: 6px 14px;
+        font-size: 13px;
+        min-height: 34px;
+      }
+      .hire-card .btn-call {
+        height: 34px;
+        width: 34px;
+        padding: 0;
+        font-size: 0;
+        border-radius: 50%;
+      }
+      .hire-card .btn-call i {
+        font-size: 14px;
+        margin: 0;
+      }
+      .hire-card .btn-call .call-number {
+        display: none;
+      }
+      @media (min-width: 769px) {
+        .hire-card .btn-call {
+          font-size: 13px;
+          padding: 0 14px;
+          width: auto;
+          height: 34px;
+          border-radius: 6px;
+        }
+        .hire-card .btn-call .call-number {
+          display: inline;
+        }
+        .hire-card .btn-call i {
+          font-size: 14px;
+          margin-right: 4px;
+        }
+      }
+
+      /* --- CONTACT INFO - NATURAL, HUMAN-LIKE STYLING --- */
+      .contact-info-list {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-top: 16px;
+      }
+      .contact-info-item {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        text-decoration: none;
+        color: inherit;
+        padding: 6px 0;
+        font-size: 15px;
+        line-height: 1.5;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .contact-info-item:last-child {
+        border-bottom: none;
+      }
+      .contact-info-item .contact-icon {
+        flex-shrink: 0;
+        width: 18px;
+        text-align: center;
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 15px;
+        transition: color 0.3s ease;
+      }
+      .contact-info-item:hover .contact-icon {
+        color: #c8a76e;
+      }
+      .contact-info-item div {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      .contact-info-item strong {
+        font-weight: 500;
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.5);
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+      .contact-info-item span {
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 15px;
+        word-break: break-word;
+      }
+      .contact-info-item a {
+        text-decoration: none;
+        color: inherit;
+      }
+      .contact-info-item a:hover {
+        color: #c8a76e;
+      }
+      .whatsapp-icon {
+        color: #25d366 !important;
+      }
+      .contact-info-item:hover .whatsapp-icon {
+        color: #25d366 !important;
+      }
+
+      /* --- FOOTER - NATURAL, HUMAN-LIKE STYLING --- */
+      .footer {
+        background: #0a0a0a;
+        color: rgba(255, 255, 255, 0.7);
+        padding: 48px 0 24px;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1.5fr;
+        gap: 32px;
+        margin-bottom: 32px;
+      }
+      .footer-brand p {
+        margin: 12px 0 16px;
+        font-size: 14px;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.55);
+      }
+      .footer-socials {
+        display: flex;
+        gap: 8px;
+      }
+      .footer-socials a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.06);
+        color: rgba(255, 255, 255, 0.5);
+        transition: all 0.3s ease;
+        text-decoration: none;
+        font-size: 15px;
+      }
+      .footer-socials a:hover {
+        background: rgba(200, 167, 110, 0.15);
+        color: #c8a76e;
+        transform: translateY(-2px);
+      }
+      .footer-links h4 {
+        color: #fff;
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 14px;
+        letter-spacing: 0.04em;
+      }
+      .footer-links ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .footer-links ul li {
+        margin-bottom: 6px;
+      }
+      .footer-links ul li a {
+        color: rgba(255, 255, 255, 0.5);
+        text-decoration: none;
+        font-size: 14px;
+        transition: color 0.3s ease;
+      }
+      .footer-links ul li a:hover {
+        color: #c8a76e;
+      }
+      .footer-newsletter p {
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.5);
+        margin-bottom: 12px;
+      }
+      .newsletter-form {
+        display: flex;
+        gap: 6px;
+      }
+      .newsletter-form input {
+        flex: 1;
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.04);
+        color: #fff;
+        font-size: 14px;
+        min-width: 0;
+        transition: border-color 0.3s ease;
+      }
+      .newsletter-form input::placeholder {
+        color: rgba(255, 255, 255, 0.3);
+      }
+      .newsletter-form input:focus {
+        outline: none;
+        border-color: #c8a76e;
+      }
+      .newsletter-form button {
+        padding: 8px 14px;
+        border-radius: 6px;
+        border: none;
+        background: #c8a76e;
+        color: #fff;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        flex-shrink: 0;
+        font-size: 14px;
+      }
+      .newsletter-form button:hover {
+        background: #b8964e;
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+        padding-top: 20px;
+        text-align: center;
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.3);
+      }
+      .footer-bottom span {
+        color: rgba(255, 255, 255, 0.4);
+      }
+
+      @media (max-width: 992px) {
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 480px) {
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+        .newsletter-form {
+          flex-wrap: wrap;
+        }
+        .newsletter-form input {
+          flex: 1 1 100%;
+        }
+      }
+
+      /* --- OTHER STYLES (preserved) --- */
+      .text-accent {
+        color: #c8a76e;
+      }
+      .section-tag {
+        display: inline-block;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #c8a76e;
+        margin-bottom: 10px;
+      }
+      .section-title {
+        font-size: clamp(28px, 4vw, 42px);
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 16px;
+      }
+      .section-description {
+        font-size: 16px;
+        color: #6b7280;
+        max-width: 580px;
+        margin: 0 auto 40px;
+        line-height: 1.6;
+      }
+      .section-header {
+        text-align: center;
+        margin-bottom: 48px;
+      }
+
+      .top-bar .top-bar-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 16px;
+        flex-wrap: wrap;
+      }
+      .top-bar .top-bar-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .top-bar .top-bar-link {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        font-size: 13px;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        transition: color 0.3s ease;
+      }
+      .top-bar .top-bar-link:hover {
+        color: #fff;
+      }
+      .top-bar .top-bar-divider {
+        color: rgba(255, 255, 255, 0.25);
+      }
+      .top-bar .top-bar-right {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .top-bar .top-bar-text {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 13px;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .hide-mobile {
+        display: inline;
+      }
+      @media (max-width: 768px) {
+        .top-bar .top-bar-container {
+          padding: 0 12px;
+          justify-content: center;
+        }
+        .top-bar .top-bar-left {
+          gap: 6px;
+          justify-content: center;
+          width: 100%;
+        }
+        .top-bar .top-bar-link {
+          font-size: 11px;
+        }
+        .top-bar .top-bar-right {
+          display: none;
+        }
+        .hide-mobile {
+          display: none;
+        }
+      }
+
+      .navbar .nav-container {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        max-width: 1200px !important;
+        margin: 0 auto !important;
+        padding: 0 16px !important;
+        width: 100% !important;
+        position: relative !important;
+      }
+      .navbar .nav-actions {
+        display: flex !important;
+        align-items: center !important;
+        gap: 10px !important;
+        flex-shrink: 0 !important;
+      }
+      .nav-logo-img {
+        height: 40px;
+        width: auto;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+      }
+      @media (max-width: 768px) {
+        .contact-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* Service cards */
+      .service-card {
+        background-size: cover;
+        background-position: center;
+        border-radius: 12px;
+        overflow: hidden;
+        position: relative;
+        min-height: 280px;
+      }
+      .service-card-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.7),
+          rgba(0, 0, 0, 0.2)
+        );
+        z-index: 1;
+      }
+      .service-card-content {
+        position: relative;
+        z-index: 2;
+        padding: 24px;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        justify-content: flex-end;
+      }
+      .service-card-title {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+      .service-card-description {
+        font-size: 14px;
+        opacity: 0.9;
+        margin-bottom: 12px;
+        line-height: 1.5;
+      }
+      .service-card-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 12px;
+      }
+      .service-card-tags span {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 500;
+        backdrop-filter: blur(4px);
+      }
+
+      /* Hire cards */
+      .hire-card {
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+      .hire-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      }
+      .hire-card-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      /* Fleet */
+      .fleet-card {
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      }
+      .fleet-card-image {
+        height: 200px;
+        overflow: hidden;
+      }
+      .fleet-card-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .fleet-card-body {
+        padding: 20px;
+      }
+      .fleet-card-title {
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 6px;
+      }
+      .fleet-card-desc {
+        font-size: 14px;
+        color: #6b7280;
+        margin-bottom: 12px;
+      }
+      .fleet-features {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .fleet-features li {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 13px;
+        color: #4b5563;
+      }
+      .fleet-features li i {
+        color: #c8a76e;
+      }
+
+      .safety-commitment {
+        margin-top: 40px;
+      }
+      .safety-card {
+        background: #f8f9fc;
+        padding: 32px;
+        border-radius: 12px;
+        text-align: center;
+      }
+      .safety-icon {
+        font-size: 40px;
+        color: #c8a76e;
+        margin-bottom: 16px;
+      }
+      .safety-card h3 {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+      .safety-card p {
+        color: #6b7280;
+        max-width: 600px;
+        margin: 0 auto 16px;
+      }
+      .safety-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px 24px;
+      }
+      .safety-list span {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 14px;
+        color: #4b5563;
+      }
+      .safety-list span i {
+        color: #c8a76e;
+      }
+
+      .testimonial-card {
+        background: #fff;
+        padding: 24px;
+        border-radius: 12px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      }
+      .testimonial-stars {
+        color: #f59e0b;
+        margin-bottom: 12px;
+      }
+      .testimonial-text {
+        font-size: 15px;
+        line-height: 1.6;
+        color: #1a1a2e;
+        margin-bottom: 16px;
+      }
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .author-avatar {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: #c8a76e;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 16px;
+      }
+      .testimonial-author strong {
+        display: block;
+        font-weight: 600;
+      }
+      .testimonial-author span {
+        font-size: 13px;
+        color: #6b7280;
+      }
+
+      .faq-item {
+        border-bottom: 1px solid #e5e7eb;
+        padding: 12px 0;
+      }
+      .faq-question {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        background: none;
+        border: none;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        padding: 8px 0;
+        text-align: left;
+        color: #1a1a2e;
+      }
+      .faq-question i {
+        transition: transform 0.3s ease;
+        font-size: 18px;
+        color: #c8a76e;
+      }
+      .faq-question[aria-expanded="true"] i {
+        transform: rotate(45deg);
+      }
+      .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition:
+          max-height 0.4s ease,
+          padding 0.3s ease;
+      }
+      .faq-answer p {
+        padding: 8px 0 12px;
+        color: #6b7280;
+        line-height: 1.6;
+        margin: 0;
+      }
+      .faq-question[aria-expanded="true"] + .faq-answer {
+        max-height: 200px;
+      }
+
+      .footer {
+        background: #1a1a2e;
+        color: rgba(255, 255, 255, 0.8);
+        padding: 48px 0 24px;
+      }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1.5fr;
+        gap: 30px;
+        margin-bottom: 32px;
+      }
+      .footer-brand p {
+        margin: 12px 0 16px;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      .footer-socials {
+        display: flex;
+        gap: 12px;
+      }
+      .footer-socials a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        transition:
+          background 0.3s ease,
+          transform 0.2s ease;
+        text-decoration: none;
+      }
+      .footer-socials a:hover {
+        background: #c8a76e;
+        transform: translateY(-2px);
+      }
+      .footer-links h4 {
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 16px;
+      }
+      .footer-links ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .footer-links ul li {
+        margin-bottom: 8px;
+      }
+      .footer-links ul li a {
+        color: rgba(255, 255, 255, 0.7);
+        text-decoration: none;
+        font-size: 14px;
+        transition: color 0.3s ease;
+      }
+      .footer-links ul li a:hover {
+        color: #c8a76e;
+      }
+      .footer-newsletter p {
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+      .newsletter-form {
+        display: flex;
+        gap: 8px;
+      }
+      .newsletter-form input {
+        flex: 1;
+        padding: 10px 14px;
+        border-radius: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.05);
+        color: #fff;
+        font-size: 14px;
+        min-width: 0;
+      }
+      .newsletter-form input::placeholder {
+        color: rgba(255, 255, 255, 0.4);
+      }
+      .newsletter-form button {
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: none;
+        background: #c8a76e;
+        color: #fff;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        flex-shrink: 0;
+      }
+      .newsletter-form button:hover {
+        background: #b8964e;
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 20px;
+        text-align: center;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.5);
+      }
+
+      @media (max-width: 992px) {
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 480px) {
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+        .newsletter-form {
+          flex-wrap: wrap;
+        }
+        .newsletter-form input {
+          flex: 1 1 100%;
+        }
+      }
+
+      .hero-stats {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 32px;
+      }
+      .hero-stat {
+        text-align: center;
+        color: #fff;
+      }
+      .stat-number {
+        display: block;
+        font-size: 28px;
+        font-weight: 700;
+      }
+      .stat-label {
+        font-size: 14px;
+        opacity: 0.8;
+      }
+      @media (max-width: 480px) {
+        .hero-stats {
+          gap: 20px;
+          flex-wrap: wrap;
+        }
+        .stat-number {
+          font-size: 22px;
+        }
+      }
+
+      /* About grid */
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: center;
+      }
+      @media (max-width: 768px) {
         .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
-            align-items: center;
+          grid-template-columns: 1fr;
         }
-        @media (max-width: 768px) {
-            .about-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-        .about-image-wrapper {
-            position: relative;
-        }
-        .about-image {
-            border-radius: 12px;
-            overflow: hidden;
-        }
-        .about-image img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-        .about-badge {
-            position: absolute;
-            bottom: 20px;
-            left: 20px;
-            background: rgba(0,0,0,0.7);
-            backdrop-filter: blur(8px);
-            padding: 10px 18px;
-            border-radius: 30px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            color: #fff;
-            font-weight: 500;
-            font-size: 14px;
-        }
-        .about-badge i {
-            color: #c8a76e;
-            font-size: 18px;
-        }
-        .about-text {
-            color: #6b7280;
-            line-height: 1.8;
-            margin-bottom: 16px;
-        }
-        .about-features {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px 16px;
-            margin: 20px 0 24px;
-        }
-        .about-feature {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 14px;
-            color: #1a1a2e;
-        }
-        .about-feature i {
-            color: #c8a76e;
-        }
+      }
+      .about-image-wrapper {
+        position: relative;
+      }
+      .about-image {
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .about-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .about-badge {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        background: rgba(0, 0, 0, 0.7);
+        backdrop-filter: blur(8px);
+        padding: 10px 18px;
+        border-radius: 30px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #fff;
+        font-weight: 500;
+        font-size: 14px;
+      }
+      .about-badge i {
+        color: #c8a76e;
+        font-size: 18px;
+      }
+      .about-text {
+        color: #6b7280;
+        line-height: 1.8;
+        margin-bottom: 16px;
+      }
+      .about-features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px 16px;
+        margin: 20px 0 24px;
+      }
+      .about-feature {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        color: #1a1a2e;
+      }
+      .about-feature i {
+        color: #c8a76e;
+      }
 
-        /* Hero section base */
+      /* Hero section base */
+      .hero {
+        position: relative;
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%);
+        padding: 80px 24px;
+        overflow: hidden;
+      }
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.4);
+        z-index: 1;
+      }
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+        text-align: center;
+        color: #fff;
+        padding: 20px 0;
+      }
+      .hero-tag {
+        display: inline-block;
+        background: rgba(200, 167, 110, 0.2);
+        padding: 6px 20px;
+        border-radius: 30px;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        color: #c8a76e;
+        margin-bottom: 16px;
+        border: 1px solid rgba(200, 167, 110, 0.2);
+      }
+      .hero-title {
+        font-size: clamp(36px, 6vw, 64px);
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 16px;
+      }
+      .hero-emphasis {
+        color: #c8a76e;
+      }
+      .hero-subtitle {
+        font-size: 18px;
+        opacity: 0.85;
+        max-width: 600px;
+        margin: 0 auto 24px;
+        line-height: 1.6;
+      }
+      @media (max-width: 480px) {
         .hero {
-            position: relative;
-            min-height: 80vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%);
-            padding: 80px 24px;
-            overflow: hidden;
-        }
-        .hero-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(0,0,0,0.4);
-            z-index: 1;
-        }
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            max-width: 800px;
-            text-align: center;
-            color: #fff;
-            padding: 20px 0;
-        }
-        .hero-tag {
-            display: inline-block;
-            background: rgba(200,167,110,0.2);
-            padding: 6px 20px;
-            border-radius: 30px;
-            font-size: 13px;
-            font-weight: 500;
-            letter-spacing: 1px;
-            color: #c8a76e;
-            margin-bottom: 16px;
-            border: 1px solid rgba(200,167,110,0.2);
+          min-height: 60vh;
+          padding: 60px 16px;
         }
         .hero-title {
-            font-size: clamp(36px, 6vw, 64px);
-            font-weight: 800;
-            line-height: 1.1;
-            margin-bottom: 16px;
-        }
-        .hero-emphasis {
-            color: #c8a76e;
+          font-size: 28px;
         }
         .hero-subtitle {
-            font-size: 18px;
-            opacity: 0.85;
-            max-width: 600px;
-            margin: 0 auto 24px;
-            line-height: 1.6;
+          font-size: 15px;
         }
-        @media (max-width: 480px) {
-            .hero {
-                min-height: 60vh;
-                padding: 60px 16px;
-            }
-            .hero-title {
-                font-size: 28px;
-            }
-            .hero-subtitle {
-                font-size: 15px;
-            }
-            .hero-tag {
-                font-size: 11px;
-                padding: 4px 16px;
-            }
+        .hero-tag {
+          font-size: 11px;
+          padding: 4px 16px;
         }
+      }
 
-        /* Contact form */
+      /* Contact form */
+      .contact-form-wrapper {
+        background: #fff;
+        padding: 32px;
+        border-radius: 12px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      }
+      .contact-info-wrapper {
+        background: #f8f9fc;
+        padding: 32px;
+        border-radius: 12px;
+      }
+      .form-title {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #1a1a2e;
+      }
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      @media (max-width: 480px) {
+        .form-row {
+          grid-template-columns: 1fr;
+        }
         .contact-form-wrapper {
-            background: #fff;
-            padding: 32px;
-            border-radius: 12px;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+          padding: 20px;
         }
         .contact-info-wrapper {
-            background: #f8f9fc;
-            padding: 32px;
-            border-radius: 12px;
+          padding: 20px;
         }
-        .form-title {
-            font-size: 22px;
-            font-weight: 700;
-            margin-bottom: 20px;
-            color: #1a1a2e;
-        }
-        .form-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 16px;
-        }
-        @media (max-width: 480px) {
-            .form-row {
-                grid-template-columns: 1fr;
-            }
-            .contact-form-wrapper {
-                padding: 20px;
-            }
-            .contact-info-wrapper {
-                padding: 20px;
-            }
-        }
-        .form-group {
-            margin-bottom: 16px;
-        }
-        .form-group label {
-            display: block;
-            font-weight: 500;
-            font-size: 14px;
-            margin-bottom: 4px;
-            color: #1a1a2e;
-        }
-        .form-group input,
-        .form-group select,
-        .form-group textarea {
-            width: 100%;
-            padding: 10px 14px;
-            border: 1px solid #e5e7eb;
-            border-radius: 8px;
-            font-size: 14px;
-            font-family: inherit;
-            transition: border-color 0.3s ease;
-            background: #fff;
-        }
-        .form-group input:focus,
-        .form-group select:focus,
-        .form-group textarea:focus {
-            outline: none;
-            border-color: #c8a76e;
-        }
-        .form-group textarea {
-            resize: vertical;
-            min-height: 100px;
-        }
-        .btn-submit {
-            width: 100%;
-            justify-content: center;
-            margin-top: 8px;
-        }
+      }
+      .form-group {
+        margin-bottom: 16px;
+      }
+      .form-group label {
+        display: block;
+        font-weight: 500;
+        font-size: 14px;
+        margin-bottom: 4px;
+        color: #1a1a2e;
+      }
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        font-size: 14px;
+        font-family: inherit;
+        transition: border-color 0.3s ease;
+        background: #fff;
+      }
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: #c8a76e;
+      }
+      .form-group textarea {
+        resize: vertical;
+        min-height: 100px;
+      }
+      .btn-submit {
+        width: 100%;
+        justify-content: center;
+        margin-top: 8px;
+      }
 
-        .contact-info-card h3 {
-            font-size: 20px;
-            font-weight: 700;
-            margin-bottom: 8px;
-            color: #1a1a2e;
-        }
-        .contact-info-card p {
-            color: #6b7280;
-            margin-bottom: 20px;
-        }
+      .contact-info-card h3 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: #1a1a2e;
+      }
+      .contact-info-card p {
+        color: #6b7280;
+        margin-bottom: 20px;
+      }
     </style>
-</head>
-<body>
-
+  </head>
+  <body>
     <!-- TOP BAR -->
     <div class="top-bar">
-        <div class="top-bar-container">
-            <div class="top-bar-left">
-                <a href="mailto:shafitrides@gmail.com" class="top-bar-link">
-                    <i class="fa-solid fa-envelope"></i>
-                    <span class="hide-mobile">shafitrides@gmail.com</span>
-                </a>
-                <span class="top-bar-divider hide-mobile">|</span>
-                <a href="https://wa.me/254713523897" target="_blank" rel="noopener noreferrer" class="top-bar-link whatsapp-link">
-                    <i class="fa-brands fa-whatsapp"></i>
-                    <span>+254 713 523 897</span>
-                </a>
-            </div>
-            <div class="top-bar-right hide-mobile">
-                <span class="top-bar-text"><i class="fa-solid fa-clock"></i> 24/7</span>
-                <span class="top-bar-divider">|</span>
-                <span class="top-bar-text"><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</span>
-            </div>
+      <div class="top-bar-container">
+        <div class="top-bar-left">
+          <a href="mailto:shafitrides@gmail.com" class="top-bar-link">
+            <i class="fa-solid fa-envelope"></i>
+            <span class="hide-mobile">shafitrides@gmail.com</span>
+          </a>
+          <span class="top-bar-divider hide-mobile">|</span>
+          <a
+            href="https://wa.me/25435108287"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="top-bar-link whatsapp-link"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>+254 351 082 87</span>
+          </a>
         </div>
+        <div class="top-bar-right hide-mobile">
+          <span class="top-bar-text"
+            ><i class="fa-solid fa-clock"></i> 24/7</span
+          >
+          <span class="top-bar-divider">|</span>
+          <span class="top-bar-text"
+            ><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</span
+          >
+        </div>
+      </div>
     </div>
 
     <!-- NAVIGATION -->
     <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">
-                <img src="image/shafit_logo.png" alt="Shafit Rides – Luxury Transportation" class="nav-logo-img">
-            </a>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#car-hire" class="nav-link">Car Hire</a></li>
-                <li><a href="#fleet" class="nav-link">Fleet</a></li>
-                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
-                <li><a href="#faq" class="nav-link">FAQ</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="nav-actions">
-                <a href="#book-now" class="btn-book-nav">
-                    <span class="btn-book-text">Book Now</span>
-                </a>
-                <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
-                    <span class="hamburger-line"></span>
-                    <span class="hamburger-line"></span>
-                    <span class="hamburger-line"></span>
-                </button>
-            </div>
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">
+          <img
+            src="image/shafit_logo.png"
+            alt="Shafit Rides â€“ Luxury Transportation"
+            class="nav-logo-img"
+          />
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#car-hire" class="nav-link">Car Hire</a></li>
+          <li><a href="#fleet" class="nav-link">Fleet</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#book-now" class="btn-book-nav">
+            <span class="btn-book-text">Book Now</span>
+          </a>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Menu"
+            aria-expanded="false"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
         </div>
+      </div>
     </nav>
 
     <!-- HERO -->
     <section class="hero" id="home">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <span class="hero-tag">Luxury. Comfort. Trust.</span>
-            <h1 class="hero-title">Every Journey, <span class="hero-emphasis">Elevated</span></h1>
-            <p class="hero-subtitle">Premium executive transportation for individuals, corporate clients, tourists and groups – reliable, safe, and comfortable.</p>
-            <div class="hero-buttons">
-                <a href="#book-now" class="btn-primary"><i class="fa-solid fa-car"></i> Book Your Ride Today</a>
-                <a href="#services" class="btn-secondary">Explore Services <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-            <div class="hero-stats">
-                <div class="hero-stat"><span class="stat-number">24/7</span><span class="stat-label">Availability</span></div>
-                <div class="hero-stat"><span class="stat-number">100%</span><span class="stat-label">Satisfaction</span></div>
-                <div class="hero-stat"><span class="stat-number">5+</span><span class="stat-label">Years Exp</span></div>
-            </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-tag">Luxury. Comfort. Trust.</span>
+        <h1 class="hero-title">
+          Every Journey, <span class="hero-emphasis">Elevated</span>
+        </h1>
+        <p class="hero-subtitle">
+          Premium executive transportation for individuals, corporate clients,
+          tourists and groups â€“ reliable, safe, and comfortable.
+        </p>
+        <div class="hero-buttons">
+          <a href="#book-now" class="btn-primary"
+            ><i class="fa-solid fa-car"></i> Book Your Ride Today</a
+          >
+          <a href="#services" class="btn-secondary"
+            >Explore Services <i class="fa-solid fa-arrow-right"></i
+          ></a>
         </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="stat-number">24/7</span
+            ><span class="stat-label">Availability</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-number">100%</span
+            ><span class="stat-label">Satisfaction</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-number">5+</span
+            ><span class="stat-label">Years Exp</span>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ABOUT -->
     <section class="about" id="about">
-        <div class="section-container">
-            <div class="about-grid">
-                <div class="about-image-wrapper">
-                    <div class="about-image">
-                        <img src="image/about_us.png" alt="Luxury executive car interior" loading="lazy">
-                    </div>
-                    <div class="about-image-accent"></div>
-                    <div class="about-badge"><i class="fa-solid fa-shield-halved"></i><span>Trusted & Insured</span></div>
-                </div>
-                <div class="about-content">
-                    <span class="section-tag">About Us</span>
-                    <h2 class="section-title">Your Trusted Transportation <span class="text-accent">Partner</span></h2>
-                    <p class="about-text">Shafit Rides is a premium transportation company committed to delivering safe, reliable, and professional travel experiences. We specialise in executive transport solutions for business professionals, tourists, families, and corporate clients across Kenya.</p>
-                    <p class="about-text">Our mission: exceptional service combining comfort, punctuality, professionalism, and luxury. From airport transfers to group travel, every journey is seamless.</p>
-                    <div class="about-features">
-                        <div class="about-feature"><i class="fa-solid fa-circle-check"></i><span>Professional drivers</span></div>
-                        <div class="about-feature"><i class="fa-solid fa-circle-check"></i><span>Well‑maintained vehicles</span></div>
-                        <div class="about-feature"><i class="fa-solid fa-circle-check"></i><span>Punctual & reliable</span></div>
-                        <div class="about-feature"><i class="fa-solid fa-circle-check"></i><span>24/7 support</span></div>
-                        <div class="about-feature"><i class="fa-solid fa-circle-check"></i><span>Affordable luxury</span></div>
-                        <div class="about-feature"><i class="fa-solid fa-circle-check"></i><span>Custom solutions</span></div>
-                    </div>
-                    <a href="#contact" class="btn-primary"><i class="fa-solid fa-phone"></i> Get in Touch</a>
-                </div>
+      <div class="section-container">
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <div class="about-image">
+              <img
+                src="image/about_us.png"
+                alt="Luxury executive car interior"
+                loading="lazy"
+              />
             </div>
+            <div class="about-image-accent"></div>
+            <div class="about-badge">
+              <i class="fa-solid fa-shield-halved"></i
+              ><span>Trusted & Insured</span>
+            </div>
+          </div>
+          <div class="about-content">
+            <span class="section-tag">About Us</span>
+            <h2 class="section-title">
+              Your Trusted Transportation
+              <span class="text-accent">Partner</span>
+            </h2>
+            <p class="about-text">
+              Shafit Rides is a premium transportation company committed to
+              delivering safe, reliable, and professional travel experiences. We
+              specialise in executive transport solutions for business
+              professionals, tourists, families, and corporate clients across
+              Kenya.
+            </p>
+            <p class="about-text">
+              Our mission: exceptional service combining comfort, punctuality,
+              professionalism, and luxury. From airport transfers to group
+              travel, every journey is seamless.
+            </p>
+            <div class="about-features">
+              <div class="about-feature">
+                <i class="fa-solid fa-circle-check"></i
+                ><span>Professional drivers</span>
+              </div>
+              <div class="about-feature">
+                <i class="fa-solid fa-circle-check"></i
+                ><span>Wellâ€‘maintained vehicles</span>
+              </div>
+              <div class="about-feature">
+                <i class="fa-solid fa-circle-check"></i
+                ><span>Punctual & reliable</span>
+              </div>
+              <div class="about-feature">
+                <i class="fa-solid fa-circle-check"></i
+                ><span>24/7 support</span>
+              </div>
+              <div class="about-feature">
+                <i class="fa-solid fa-circle-check"></i
+                ><span>Affordable luxury</span>
+              </div>
+              <div class="about-feature">
+                <i class="fa-solid fa-circle-check"></i
+                ><span>Custom solutions</span>
+              </div>
+            </div>
+            <a href="#contact" class="btn-primary"
+              ><i class="fa-solid fa-phone"></i> Get in Touch</a
+            >
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- SERVICES -->
     <section class="services" id="services">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">Our Services</span>
-                <h2 class="section-title">Premium Transport <span class="text-accent">Solutions</span></h2>
-                <p class="section-description">From airport transfers to group travel, we offer comprehensive executive transportation.</p>
-            </div>
-            <div class="services-grid">
-                <!-- Service 1 -->
-                <div class="service-card" style="background-image: url('image/airport\ transfer.jpg');">
-                    <div class="service-card-overlay"></div>
-                    <div class="service-card-content">
-                        <h3 class="service-card-title">Airport Transfers</h3>
-                        <p class="service-card-description">Timely pickups & drop‑offs. Perfect for business travellers, tourists, and families.</p>
-                        <div class="service-card-tags"><span>Business</span><span>Tourists</span><span>Families</span></div>
-                        <div class="inquire-actions">
-                            <a href="https://wa.me/254713523897?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20your%20Airport%20Transfer%20services.%20Please%20share%20details%20on%20pricing%20and%20availability." target="_blank" rel="noopener" class="btn-inquire">Inquire <i class="fa-solid fa-arrow-right"></i></a>
-                            <a href="tel:+254713523897" class="btn-call phone-alt" aria-label="Call us">
-                                <i class="fa-solid fa-phone"></i>
-                                <span class="call-number">+254 713 523 897</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Service 2 -->
-                <div class="service-card" style="background-image: url('image/vip_transport.jpg');">
-                    <div class="service-card-overlay"></div>
-                    <div class="service-card-content">
-                        <h3 class="service-card-title">VIP Transport</h3>
-                        <p class="service-card-description">Executive vehicles, professional chauffeurs, privacy and personalised service.</p>
-                        <div class="service-card-tags"><span>Executives</span><span>Dignitaries</span></div>
-                        <div class="inquire-actions">
-                            <a href="https://wa.me/254713523897?text=Hi%20Shafit%20Rides%2C%20I'm%20interested%20in%20your%20VIP%20Transport%20service.%20Please%20share%20rates%20and%20vehicle%20options." target="_blank" rel="noopener" class="btn-inquire">Inquire <i class="fa-solid fa-arrow-right"></i></a>
-                            <a href="tel:+254713523897" class="btn-call phone-alt" aria-label="Call us">
-                                <i class="fa-solid fa-phone"></i>
-                                <span class="call-number">+254 713 523 897</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Service 3 -->
-                <div class="service-card" style="background-image: url('image/corporate.jpg');">
-                    <div class="service-card-overlay"></div>
-                    <div class="service-card-content">
-                        <h3 class="service-card-title">Corporate Travel</h3>
-                        <p class="service-card-description">Reliable staff & client movement for meetings, conferences, and corporate events.</p>
-                        <div class="service-card-tags"><span>Meetings</span><span>Conferences</span></div>
-                        <div class="inquire-actions">
-                            <a href="https://wa.me/254713523897?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20Corporate%20Travel%20solutions%20for%20our%20team.%20Please%20share%20fleet%20options%20and%20pricing." target="_blank" rel="noopener" class="btn-inquire">Inquire <i class="fa-solid fa-arrow-right"></i></a>
-                            <a href="tel:+254713523897" class="btn-call phone-alt" aria-label="Call us">
-                                <i class="fa-solid fa-phone"></i>
-                                <span class="call-number">+254 713 523 897</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Service 4 -->
-                <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?');">
-                    <div class="service-card-overlay"></div>
-                    <div class="service-card-content">
-                        <h3 class="service-card-title">Chauffeur Services</h3>
-                        <p class="service-card-description">Professional drivers at your service – safe, courteous, and flexible scheduling.</p>
-                        <div class="service-card-tags"><span>Local Experts</span><span>Flexible</span></div>
-                        <div class="inquire-actions">
-                            <a href="https://wa.me/254713523897?text=Hi%20Shafit%20Rides%2C%20I'm%20interested%20in%20your%20Chauffeur%20Services.%20Please%20tell%20me%20more%20about%20pricing%20and%20availability." target="_blank" rel="noopener" class="btn-inquire">Inquire <i class="fa-solid fa-arrow-right"></i></a>
-                            <a href="tel:+254713523897" class="btn-call phone-alt" aria-label="Call us">
-                                <i class="fa-solid fa-phone"></i>
-                                <span class="call-number">+254 713 523 897</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Service 5 -->
-                <div class="service-card" style="background-image: url('image/rosa_bus.jpg');">
-                    <div class="service-card-overlay"></div>
-                    <div class="service-card-content">
-                        <h3 class="service-card-title">Group Travel – Rosa Buses</h3>
-                        <p class="service-card-description">Spacious Rosa buses for weddings, church events, school trips, and tours.</p>
-                        <div class="service-card-tags"><span>Weddings</span><span>Church</span><span>Tours</span></div>
-                        <div class="inquire-actions">
-                            <a href="https://wa.me/254713523897?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20Group%20Travel%20with%20Rosa%20buses.%20Please%20share%20capacity%2C%20rates%2C%20and%20availability." target="_blank" rel="noopener" class="btn-inquire">Inquire <i class="fa-solid fa-arrow-right"></i></a>
-                            <a href="tel:+254713523897" class="btn-call phone-alt" aria-label="Call us">
-                                <i class="fa-solid fa-phone"></i>
-                                <span class="call-number">+254 713 523 897</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Our Services</span>
+          <h2 class="section-title">
+            Premium Transport <span class="text-accent">Solutions</span>
+          </h2>
+          <p class="section-description">
+            From airport transfers to group travel, we offer comprehensive
+            executive transportation.
+          </p>
         </div>
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div
+            class="service-card"
+            style="
+              background-image: url(&quot;image/airport\ transfer.jpg&quot;);
+            "
+          >
+            <div class="service-card-overlay"></div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Airport Transfers</h3>
+              <p class="service-card-description">
+                Timely pickups & dropâ€‘offs. Perfect for business travellers,
+                tourists, and families.
+              </p>
+              <div class="service-card-tags">
+                <span>Business</span><span>Tourists</span><span>Families</span>
+              </div>
+              <div class="inquire-actions">
+                <a
+                  href="https://wa.me/25435108287?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20your%20Airport%20Transfer%20services.%20Please%20share%20details%20on%20pricing%20and%20availability."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-inquire"
+                  >Inquire <i class="fa-solid fa-arrow-right"></i
+                ></a>
+                <a
+                  href="tel:+25435108287"
+                  class="btn-call phone-alt"
+                  aria-label="Call us"
+                >
+                  <i class="fa-solid fa-phone"></i>
+                  <span class="call-number">+254 351 082 87</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Service 2 -->
+          <div
+            class="service-card"
+            style="background-image: url(&quot;image/vip_transport.jpg&quot;)"
+          >
+            <div class="service-card-overlay"></div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">VIP Transport</h3>
+              <p class="service-card-description">
+                Executive vehicles, professional chauffeurs, privacy and
+                personalised service.
+              </p>
+              <div class="service-card-tags">
+                <span>Executives</span><span>Dignitaries</span>
+              </div>
+              <div class="inquire-actions">
+                <a
+                  href="https://wa.me/25435108287?text=Hi%20Shafit%20Rides%2C%20I'm%20interested%20in%20your%20VIP%20Transport%20service.%20Please%20share%20rates%20and%20vehicle%20options."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-inquire"
+                  >Inquire <i class="fa-solid fa-arrow-right"></i
+                ></a>
+                <a
+                  href="tel:+25435108287"
+                  class="btn-call phone-alt"
+                  aria-label="Call us"
+                >
+                  <i class="fa-solid fa-phone"></i>
+                  <span class="call-number">+254 351 082 87</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Service 3 -->
+          <div
+            class="service-card"
+            style="background-image: url(&quot;image/corporate.jpg&quot;)"
+          >
+            <div class="service-card-overlay"></div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Corporate Travel</h3>
+              <p class="service-card-description">
+                Reliable staff & client movement for meetings, conferences, and
+                corporate events.
+              </p>
+              <div class="service-card-tags">
+                <span>Meetings</span><span>Conferences</span>
+              </div>
+              <div class="inquire-actions">
+                <a
+                  href="https://wa.me/25435108287?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20Corporate%20Travel%20solutions%20for%20our%20team.%20Please%20share%20fleet%20options%20and%20pricing."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-inquire"
+                  >Inquire <i class="fa-solid fa-arrow-right"></i
+                ></a>
+                <a
+                  href="tel:+25435108287"
+                  class="btn-call phone-alt"
+                  aria-label="Call us"
+                >
+                  <i class="fa-solid fa-phone"></i>
+                  <span class="call-number">+254 351 082 87</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Service 4 -->
+          <div
+            class="service-card"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?&quot;);
+            "
+          >
+            <div class="service-card-overlay"></div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Chauffeur Services</h3>
+              <p class="service-card-description">
+                Professional drivers at your service â€“ safe, courteous, and
+                flexible scheduling.
+              </p>
+              <div class="service-card-tags">
+                <span>Local Experts</span><span>Flexible</span>
+              </div>
+              <div class="inquire-actions">
+                <a
+                  href="https://wa.me/25435108287?text=Hi%20Shafit%20Rides%2C%20I'm%20interested%20in%20your%20Chauffeur%20Services.%20Please%20tell%20me%20more%20about%20pricing%20and%20availability."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-inquire"
+                  >Inquire <i class="fa-solid fa-arrow-right"></i
+                ></a>
+                <a
+                  href="tel:+25435108287"
+                  class="btn-call phone-alt"
+                  aria-label="Call us"
+                >
+                  <i class="fa-solid fa-phone"></i>
+                  <span class="call-number">+254 351 082 87</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Service 5 -->
+          <div
+            class="service-card"
+            style="background-image: url(&quot;image/rosa_bus.jpg&quot;)"
+          >
+            <div class="service-card-overlay"></div>
+            <div class="service-card-content">
+              <h3 class="service-card-title">Group Travel â€“ Rosa Buses</h3>
+              <p class="service-card-description">
+                Spacious Rosa buses for weddings, church events, school trips,
+                and tours.
+              </p>
+              <div class="service-card-tags">
+                <span>Weddings</span><span>Church</span><span>Tours</span>
+              </div>
+              <div class="inquire-actions">
+                <a
+                  href="https://wa.me/25435108287?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20Group%20Travel%20with%20Rosa%20buses.%20Please%20share%20capacity%2C%20rates%2C%20and%20availability."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-inquire"
+                  >Inquire <i class="fa-solid fa-arrow-right"></i
+                ></a>
+                <a
+                  href="tel:+25435108287"
+                  class="btn-call phone-alt"
+                  aria-label="Call us"
+                >
+                  <i class="fa-solid fa-phone"></i>
+                  <span class="call-number">+254 351 082 87</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- CAR HIRE (Self-Drive) -->
     <section class="car-hire" id="car-hire">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">Self‑Drive</span>
-                <h2 class="section-title">Hire a Car, <span class="text-accent">Drive Yourself</span></h2>
-                <p class="section-description">Well‑maintained vehicles, flexible periods, and competitive rates for your independence.</p>
-            </div>
-            <div class="car-hire-grid">
-                <div class="hire-card">
-                    <div class="hire-card-image"><img src="image/voxy.jpg" alt="Toyota Voxy" loading="lazy"><span class="hire-badge">Popular</span></div>
-                    <div class="hire-card-body">
-                        <h3 class="hire-card-title">Toyota Voxy</h3>
-                        <p class="hire-card-desc">Spacious 7‑seater, automatic, perfect for family outings and business errands.</p>
-                        <div class="hire-card-details"><div class="hire-detail"><i class="fa-solid fa-users"></i><span>7 Seats</span></div><div class="hire-detail"><i class="fa-solid fa-gauge"></i><span>Auto</span></div><div class="hire-detail"><i class="fa-solid fa-gas-pump"></i><span>Petrol</span></div></div>
-                        <div class="hire-card-pricing"><span class="hire-price">From KES 8,500<span class="hire-period">/day</span></span></div>
-                        <div class="inquire-actions">
-                            <a href="https://wa.me/254713523897?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20hiring%20the%20Toyota%20Voxy%20(self-drive).%20Please%20share%20rates%2C%20requirements%2C%20and%20availability." target="_blank" rel="noopener" class="btn-inquire btn-inquire-hire">Inquire <i class="fa-solid fa-arrow-right"></i></a>
-                            <a href="tel:+254713523897" class="btn-call" aria-label="Call us">
-                                <i class="fa-solid fa-phone"></i>
-                                <span class="call-number">+254 713 523 897</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hire-card">
-                    <div class="hire-card-image"><img src="image/fielder.jpg" alt="Executive Sedan" loading="lazy"><span class="hire-badge hire-badge-new">New</span></div>
-                    <div class="hire-card-body">
-                        <h3 class="hire-card-title">Executive Sedan</h3>
-                        <p class="hire-card-desc">Sleek and professional, ideal for business meetings or city commutes.</p>
-                        <div class="hire-card-details"><div class="hire-detail"><i class="fa-solid fa-users"></i><span>5 Seats</span></div><div class="hire-detail"><i class="fa-solid fa-gauge"></i><span>Auto</span></div><div class="hire-detail"><i class="fa-solid fa-gas-pump"></i><span>Petrol</span></div></div>
-                        <div class="hire-card-pricing"><span class="hire-price">From KES 6,000<span class="hire-period">/day</span></span></div>
-                        <div class="inquire-actions">
-                            <a href="https://wa.me/254713523897?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20hiring%20the%20Executive%20Sedan%20(self-drive).%20Please%20share%20rates%20and%20availability." target="_blank" rel="noopener" class="btn-inquire btn-inquire-hire">Inquire <i class="fa-solid fa-arrow-right"></i></a>
-                            <a href="tel:+254713523897" class="btn-call" aria-label="Call us">
-                                <i class="fa-solid fa-phone"></i>
-                                <span class="call-number">+254 713 523 897</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hire-card">
-                    <div class="hire-card-image"><img src="image/compact_suv.jpg" alt="Compact SUV" loading="lazy"></div>
-                    <div class="hire-card-body">
-                        <h3 class="hire-card-title">Compact SUV</h3>
-                        <p class="hire-card-desc">Versatile SUV, higher ground clearance, great for city and light off‑road.</p>
-                        <div class="hire-card-details"><div class="hire-detail"><i class="fa-solid fa-users"></i><span>5 Seats</span></div><div class="hire-detail"><i class="fa-solid fa-gauge"></i><span>Auto</span></div><div class="hire-detail"><i class="fa-solid fa-gas-pump"></i><span>Petrol</span></div></div>
-                        <div class="hire-card-pricing"><span class="hire-price">From KES 7,200<span class="hire-period">/day</span></span></div>
-                        <div class="inquire-actions">
-                            <a href="https://wa.me/254713523897?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20hiring%20the%20Compact%20SUV%20(self-drive).%20Please%20share%20rates%20and%20availability." target="_blank" rel="noopener" class="btn-inquire btn-inquire-hire">Inquire <i class="fa-solid fa-arrow-right"></i></a>
-                            <a href="tel:+254713523897" class="btn-call" aria-label="Call us">
-                                <i class="fa-solid fa-phone"></i>
-                                <span class="call-number">+254 713 523 897</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- new card -->
-                <div class="hire-card">
-                    <div class="hire-card-image"><img src="image/compact_suv.jpg" alt="Compact SUV" loading="lazy"></div>
-                    <div class="hire-card-body">
-                        <h3 class="hire-card-title">Compact SUV</h3>
-                        <p class="hire-card-desc">Versatile SUV, higher ground clearance, great for city and light off‑road.</p>
-                        <div class="hire-card-details"><div class="hire-detail"><i class="fa-solid fa-users"></i><span>5 Seats</span></div><div class="hire-detail"><i class="fa-solid fa-gauge"></i><span>Auto</span></div><div class="hire-detail"><i class="fa-solid fa-gas-pump"></i><span>Petrol</span></div></div>
-                        <div class="hire-card-pricing"><span class="hire-price">From KES 7,200<span class="hire-period">/day</span></span></div>
-                        <div class="inquire-actions">
-                            <a href="https://wa.me/254713523897?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20hiring%20the%20Compact%20SUV%20(self-drive).%20Please%20share%20rates%20and%20availability." target="_blank" rel="noopener" class="btn-inquire btn-inquire-hire">Inquire <i class="fa-solid fa-arrow-right"></i></a>
-                            <a href="tel:+254713523897" class="btn-call" aria-label="Call us">
-                                <i class="fa-solid fa-phone"></i>
-                                <span class="call-number">+254 713 523 897</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="car-hire-note">
-                <div class="hire-note-card">
-                    <i class="fa-solid fa-circle-info"></i>
-                    <div><strong>Requirements:</strong> Valid driving licence, refundable deposit, ID/passport. Minimum age 23. Insurance included.</div>
-                </div>
-            </div>
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Selfâ€‘Drive</span>
+          <h2 class="section-title">
+            Hire a Car, <span class="text-accent">Drive Yourself</span>
+          </h2>
+          <p class="section-description">
+            Wellâ€‘maintained vehicles, flexible periods, and competitive rates
+            for your independence.
+          </p>
         </div>
+        <div class="car-hire-grid">
+          <div class="hire-card">
+            <div class="hire-card-image">
+              <img src="image/voxy.jpg" alt="Toyota Voxy" loading="lazy" /><span
+                class="hire-badge"
+                >Popular</span
+              >
+            </div>
+            <div class="hire-card-body">
+              <h3 class="hire-card-title">Toyota Voxy</h3>
+              <p class="hire-card-desc">
+                Spacious 7â€‘seater, automatic, perfect for family outings and
+                business errands.
+              </p>
+              <div class="hire-card-details">
+                <div class="hire-detail">
+                  <i class="fa-solid fa-users"></i><span>7 Seats</span>
+                </div>
+                <div class="hire-detail">
+                  <i class="fa-solid fa-gauge"></i><span>Auto</span>
+                </div>
+                <div class="hire-detail">
+                  <i class="fa-solid fa-gas-pump"></i><span>Petrol</span>
+                </div>
+              </div>
+              <div class="hire-card-pricing">
+                <span class="hire-price"
+                  >From KES 8,500<span class="hire-period">/day</span></span
+                >
+              </div>
+              <div class="inquire-actions">
+                <a
+                  href="https://wa.me/25435108287?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20hiring%20the%20Toyota%20Voxy%20(self-drive).%20Please%20share%20rates%2C%20requirements%2C%20and%20availability."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-inquire btn-inquire-hire"
+                  >Inquire <i class="fa-solid fa-arrow-right"></i
+                ></a>
+                <a
+                  href="tel:+25435108287"
+                  class="btn-call"
+                  aria-label="Call us"
+                >
+                  <i class="fa-solid fa-phone"></i>
+                  <span class="call-number">+254 351 082 87</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="hire-card">
+            <div class="hire-card-image">
+              <img
+                src="image/fielder.jpg"
+                alt="Executive Sedan"
+                loading="lazy"
+              /><span class="hire-badge hire-badge-new">New</span>
+            </div>
+            <div class="hire-card-body">
+              <h3 class="hire-card-title">Executive Sedan</h3>
+              <p class="hire-card-desc">
+                Sleek and professional, ideal for business meetings or city
+                commutes.
+              </p>
+              <div class="hire-card-details">
+                <div class="hire-detail">
+                  <i class="fa-solid fa-users"></i><span>5 Seats</span>
+                </div>
+                <div class="hire-detail">
+                  <i class="fa-solid fa-gauge"></i><span>Auto</span>
+                </div>
+                <div class="hire-detail">
+                  <i class="fa-solid fa-gas-pump"></i><span>Petrol</span>
+                </div>
+              </div>
+              <div class="hire-card-pricing">
+                <span class="hire-price"
+                  >From KES 6,000<span class="hire-period">/day</span></span
+                >
+              </div>
+              <div class="inquire-actions">
+                <a
+                  href="https://wa.me/25435108287?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20hiring%20the%20Executive%20Sedan%20(self-drive).%20Please%20share%20rates%20and%20availability."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-inquire btn-inquire-hire"
+                  >Inquire <i class="fa-solid fa-arrow-right"></i
+                ></a>
+                <a
+                  href="tel:+25435108287"
+                  class="btn-call"
+                  aria-label="Call us"
+                >
+                  <i class="fa-solid fa-phone"></i>
+                  <span class="call-number">+254 351 082 87</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="hire-card">
+            <div class="hire-card-image">
+              <img
+                src="image/compact_suv.jpg"
+                alt="Compact SUV"
+                loading="lazy"
+              />
+            </div>
+            <div class="hire-card-body">
+              <h3 class="hire-card-title">Compact SUV</h3>
+              <p class="hire-card-desc">
+                Versatile SUV, higher ground clearance, great for city and light
+                offâ€‘road.
+              </p>
+              <div class="hire-card-details">
+                <div class="hire-detail">
+                  <i class="fa-solid fa-users"></i><span>5 Seats</span>
+                </div>
+                <div class="hire-detail">
+                  <i class="fa-solid fa-gauge"></i><span>Auto</span>
+                </div>
+                <div class="hire-detail">
+                  <i class="fa-solid fa-gas-pump"></i><span>Petrol</span>
+                </div>
+              </div>
+              <div class="hire-card-pricing">
+                <span class="hire-price"
+                  >From KES 7,200<span class="hire-period">/day</span></span
+                >
+              </div>
+              <div class="inquire-actions">
+                <a
+                  href="https://wa.me/25435108287?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20hiring%20the%20Compact%20SUV%20(self-drive).%20Please%20share%20rates%20and%20availability."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-inquire btn-inquire-hire"
+                  >Inquire <i class="fa-solid fa-arrow-right"></i
+                ></a>
+                <a
+                  href="tel:+25435108287"
+                  class="btn-call"
+                  aria-label="Call us"
+                >
+                  <i class="fa-solid fa-phone"></i>
+                  <span class="call-number">+254 351 082 87</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- new card -->
+          <div class="hire-card">
+            <div class="hire-card-image">
+              <img
+                src="image/compact_suv.jpg"
+                alt="Compact SUV"
+                loading="lazy"
+              />
+            </div>
+            <div class="hire-card-body">
+              <h3 class="hire-card-title">Compact SUV</h3>
+              <p class="hire-card-desc">
+                Versatile SUV, higher ground clearance, great for city and light
+                offâ€‘road.
+              </p>
+              <div class="hire-card-details">
+                <div class="hire-detail">
+                  <i class="fa-solid fa-users"></i><span>5 Seats</span>
+                </div>
+                <div class="hire-detail">
+                  <i class="fa-solid fa-gauge"></i><span>Auto</span>
+                </div>
+                <div class="hire-detail">
+                  <i class="fa-solid fa-gas-pump"></i><span>Petrol</span>
+                </div>
+              </div>
+              <div class="hire-card-pricing">
+                <span class="hire-price"
+                  >From KES 7,200<span class="hire-period">/day</span></span
+                >
+              </div>
+              <div class="inquire-actions">
+                <a
+                  href="https://wa.me/25435108287?text=Hi%20Shafit%20Rides%2C%20I'd%20like%20to%20inquire%20about%20hiring%20the%20Compact%20SUV%20(self-drive).%20Please%20share%20rates%20and%20availability."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-inquire btn-inquire-hire"
+                  >Inquire <i class="fa-solid fa-arrow-right"></i
+                ></a>
+                <a
+                  href="tel:+25435108287"
+                  class="btn-call"
+                  aria-label="Call us"
+                >
+                  <i class="fa-solid fa-phone"></i>
+                  <span class="call-number">+254 351 082 87</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="car-hire-note">
+          <div class="hire-note-card">
+            <i class="fa-solid fa-circle-info"></i>
+            <div>
+              <strong>Requirements:</strong> Valid driving licence, refundable
+              deposit, ID/passport. Minimum age 23. Insurance included.
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- FLEET -->
     <section class="fleet" id="fleet">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">Our Fleet</span>
-                <h2 class="section-title">Vehicles Designed for <span class="text-accent">Excellence</span></h2>
-                <p class="section-description">Maximum comfort, safety, and luxury are maintained to the highest standards.</p>
-            </div>
-            <div class="fleet-grid">
-                <div class="fleet-card">
-                    <div class="fleet-card-image"><img src="image/voxy.jpg" alt="Toyota Voxy" loading="lazy"></div>
-                    <div class="fleet-card-body">
-                        <h3 class="fleet-card-title">Toyota Voxy</h3>
-                        <p class="fleet-card-desc">Spacious 7 seater with leather interior, climate control, ideal for VIP and airport transfers.</p>
-                        <ul class="fleet-features"><li><i class="fa-solid fa-check"></i> 7 passengers</li><li><i class="fa-solid fa-check"></i> Leather seats</li><li><i class="fa-solid fa-check"></i> Climate control</li></ul>
-                    </div>
-                </div>
-                <div class="fleet-card">
-                    <div class="fleet-card-image"><img src="image/rosa_bus.jpg" alt="Rosa Bus" loading="lazy"></div>
-                    <div class="fleet-card-body">
-                        <h3 class="fleet-card-title">Rosa Buses</h3>
-                        <p class="fleet-card-desc">20+ seater with reclining seats, AC, and entertainment system for group comfort.</p>
-                        <ul class="fleet-features"><li><i class="fa-solid fa-check"></i> 20+ passengers</li><li><i class="fa-solid fa-check"></i> Reclining seats</li><li><i class="fa-solid fa-check"></i> Air conditioning</li></ul>
-                    </div>
-                </div>
-            </div>
-            <div class="safety-commitment">
-                <div class="safety-card">
-                    <div class="safety-icon"><i class="fa-solid fa-shield-heart"></i></div>
-                    <h3>Our Safety Commitment</h3>
-                    <p>Regular inspections, professional driver training, comprehensive insurance, and compliance with all transport regulations.</p>
-                    <div class="safety-list">
-                        <span><i class="fa-solid fa-circle-check"></i> Regular inspections</span>
-                        <span><i class="fa-solid fa-circle-check"></i> Trained drivers</span>
-                        <span><i class="fa-solid fa-circle-check"></i> Full insurance</span>
-                        <span><i class="fa-solid fa-circle-check"></i> Emergency protocols</span>
-                    </div>
-                </div>
-            </div>
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Our Fleet</span>
+          <h2 class="section-title">
+            Vehicles Designed for <span class="text-accent">Excellence</span>
+          </h2>
+          <p class="section-description">
+            Maximum comfort, safety, and luxury are maintained to the highest
+            standards.
+          </p>
         </div>
+        <div class="fleet-grid">
+          <div class="fleet-card">
+            <div class="fleet-card-image">
+              <img src="image/voxy.jpg" alt="Toyota Voxy" loading="lazy" />
+            </div>
+            <div class="fleet-card-body">
+              <h3 class="fleet-card-title">Toyota Voxy</h3>
+              <p class="fleet-card-desc">
+                Spacious 7 seater with leather interior, climate control, ideal
+                for VIP and airport transfers.
+              </p>
+              <ul class="fleet-features">
+                <li><i class="fa-solid fa-check"></i> 7 passengers</li>
+                <li><i class="fa-solid fa-check"></i> Leather seats</li>
+                <li><i class="fa-solid fa-check"></i> Climate control</li>
+              </ul>
+            </div>
+          </div>
+          <div class="fleet-card">
+            <div class="fleet-card-image">
+              <img src="image/rosa_bus.jpg" alt="Rosa Bus" loading="lazy" />
+            </div>
+            <div class="fleet-card-body">
+              <h3 class="fleet-card-title">Rosa Buses</h3>
+              <p class="fleet-card-desc">
+                20+ seater with reclining seats, AC, and entertainment system
+                for group comfort.
+              </p>
+              <ul class="fleet-features">
+                <li><i class="fa-solid fa-check"></i> 20+ passengers</li>
+                <li><i class="fa-solid fa-check"></i> Reclining seats</li>
+                <li><i class="fa-solid fa-check"></i> Air conditioning</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="safety-commitment">
+          <div class="safety-card">
+            <div class="safety-icon">
+              <i class="fa-solid fa-shield-heart"></i>
+            </div>
+            <h3>Our Safety Commitment</h3>
+            <p>
+              Regular inspections, professional driver training, comprehensive
+              insurance, and compliance with all transport regulations.
+            </p>
+            <div class="safety-list">
+              <span
+                ><i class="fa-solid fa-circle-check"></i> Regular
+                inspections</span
+              >
+              <span
+                ><i class="fa-solid fa-circle-check"></i> Trained drivers</span
+              >
+              <span
+                ><i class="fa-solid fa-circle-check"></i> Full insurance</span
+              >
+              <span
+                ><i class="fa-solid fa-circle-check"></i> Emergency
+                protocols</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- TESTIMONIALS -->
     <section class="testimonials" id="testimonials">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">Testimonials</span>
-                <h2 class="section-title">What Our <span class="text-accent">Clients Say</span></h2>
-            </div>
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                    <p class="testimonial-text">"Professional, punctual, and extremely comfortable. Highly recommended for business travel."</p>
-                    <div class="testimonial-author"><div class="author-avatar">MK</div><div><strong>Marvin Kabuka. </strong><span>Business Executive</span></div></div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                    <p class="testimonial-text">"Airport transfer was seamless. They tracked my flight and adjusted for delay. Excellent service."</p>
-                    <div class="testimonial-author"><div class="author-avatar">HA</div><div><strong>Horus Alela. </strong><span>International Visitor</span></div></div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                    <p class="testimonial-text">"Our corporate team was impressed. The Rosa bus was clean, comfortable, and the driver exceptional."</p>
-                    <div class="testimonial-author"><div class="author-avatar">PO</div><div><strong>Peter Omondi. </strong><span>Corporate Client</span></div></div>
-                </div>
-            </div>
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">
+            What Our <span class="text-accent">Clients Say</span>
+          </h2>
         </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Professional, punctual, and extremely comfortable. Highly
+              recommended for business travel."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MK</div>
+              <div>
+                <strong>Marvin Kabuka. </strong><span>Business Executive</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Airport transfer was seamless. They tracked my flight and
+              adjusted for delay. Excellent service."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">HA</div>
+              <div>
+                <strong>Horus Alela. </strong><span>International Visitor</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Our corporate team was impressed. The Rosa bus was clean,
+              comfortable, and the driver exceptional."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">PO</div>
+              <div>
+                <strong>Peter Omondi. </strong><span>Corporate Client</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- FAQ -->
     <section class="faq" id="faq">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">FAQ</span>
-                <h2 class="section-title">Frequently <span class="text-accent">Asked Questions</span></h2>
-            </div>
-            <div class="faq-list">
-                <div class="faq-item">
-                    <button class="faq-question" aria-expanded="false"><span>How do I book a ride?</span><i class="fa-solid fa-plus"></i></button>
-                    <div class="faq-answer"><p>Via our website, phone, WhatsApp, or email. Just share your travel details and we confirm promptly.</p></div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question" aria-expanded="false"><span>Do you offer airport pickups?</span><i class="fa-solid fa-plus"></i></button>
-                    <div class="faq-answer"><p>Yes, JKIA, Wilson, and Mombasa. We monitor flights for delays and adjust pickup times.</p></div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question" aria-expanded="false"><span>Can I hire for a full day?</span><i class="fa-solid fa-plus"></i></button>
-                    <div class="faq-answer"><p>Absolutely. Flexible hourly, half‑day, and full‑day packages available.</p></div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question" aria-expanded="false"><span>Do you provide group transport?</span><i class="fa-solid fa-plus"></i></button>
-                    <div class="faq-answer"><p>Yes, our Rosa buses carry 20+ passengers for weddings, church, school trips, and group tours.</p></div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question" aria-expanded="false"><span>What areas do you cover?</span><i class="fa-solid fa-plus"></i></button>
-                    <div class="faq-answer"><p>Nairobi metropolitan area and inter‑city travel across Kenya upon request.</p></div>
-                </div>
-            </div>
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">
+            Frequently <span class="text-accent">Asked Questions</span>
+          </h2>
         </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do I book a ride?</span><i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Via our website, phone, WhatsApp, or email. Just share your
+                travel details and we confirm promptly.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you offer airport pickups?</span
+              ><i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, JKIA, Wilson, and Mombasa. We monitor flights for delays
+                and adjust pickup times.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I hire for a full day?</span
+              ><i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Absolutely. Flexible hourly, halfâ€‘day, and fullâ€‘day packages
+                available.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you provide group transport?</span
+              ><i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, our Rosa buses carry 20+ passengers for weddings, church,
+                school trips, and group tours.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What areas do you cover?</span
+              ><i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Nairobi metropolitan area and interâ€‘city travel across Kenya
+                upon request.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- CONTACT / BOOK NOW -->
     <section class="contact" id="book-now">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">Get in Touch</span>
-                <h2 class="section-title">Ready to Travel in <span class="text-accent">Comfort & Style?</span></h2>
-                <p class="section-description">Request a custom quote for your trip, event, or corporate engagement.</p>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm">
-                        <h3 class="form-title">Request a Quote</h3>
-                        <div class="form-row">
-                            <div class="form-group"><label for="fullName">Full Name *</label><input type="text" id="fullName" name="fullName" placeholder="Your full name" required></div>
-                            <div class="form-group"><label for="email">Email *</label><input type="email" id="email" name="email" placeholder="Your email" required></div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group"><label for="phone">Phone *</label><input type="tel" id="phone" name="phone" placeholder="+254 7XX XXX XXX" required></div>
-                            <div class="form-group"><label for="serviceType">Service *</label><select id="serviceType" name="serviceType" required>
-                                <option value="">Select service</option>
-                                <option value="airport-transfer">Airport Transfer</option>
-                                <option value="vip-transport">VIP Transport</option>
-                                <option value="corporate-travel">Corporate Travel</option>
-                                <option value="chauffeur">Chauffeur Service</option>
-                                <option value="group-travel">Group Travel – Rosa Bus</option>
-                                <option value="car-hire">Car Hire – Self‑Drive</option>
-                                <option value="other">Other</option>
-                            </select></div>
-                        </div>
-                        <div class="form-group"><label for="message">Additional Details</label><textarea id="message" name="message" rows="4" placeholder="Dates, destination, passengers..."></textarea></div>
-                        <button type="submit" class="btn-primary btn-submit"><i class="fa-solid fa-paper-plane"></i> Send Inquiry</button>
-                    </form>
-                </div>
-                <div class="contact-info-wrapper">
-                    <div class="contact-info-card">
-                        <h3>Contact Information</h3>
-                        <p>Reach out anytime – we're here 24/7.</p>
-                        <div class="contact-info-list">
-                            <a href="tel:+254713523897" class="contact-info-item">
-                                <i class="fa-solid fa-phone contact-icon"></i>
-                                <div>
-                                    <strong>Phone</strong>
-                                    <span>+254 713 523 897</span>
-                                </div>
-                            </a>
-                            <a href="https://wa.me/254713523897" target="_blank" rel="noopener" class="contact-info-item">
-                                <i class="fa-brands fa-whatsapp contact-icon whatsapp-icon"></i>
-                                <div>
-                                    <strong>WhatsApp</strong>
-                                    <span>+254 713 523 897</span>
-                                </div>
-                            </a>
-                            <a href="mailto:shafitrides@gmail.com" class="contact-info-item">
-                                <i class="fa-solid fa-envelope contact-icon"></i>
-                                <div>
-                                    <strong>Email</strong>
-                                    <span>shafitrides@gmail.com</span>
-                                </div>
-                            </a>
-                            <div class="contact-info-item">
-                                <i class="fa-solid fa-location-dot contact-icon"></i>
-                                <div>
-                                    <strong>Location</strong>
-                                    <span>Nairobi, Kenya</span>
-                                </div>
-                            </div>
-                            <div class="contact-info-item">
-                                <i class="fa-solid fa-clock contact-icon"></i>
-                                <div>
-                                    <strong>Hours</strong>
-                                    <span>Monday – Sunday: 24 Hours</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">
+            Ready to Travel in <span class="text-accent">Comfort & Style?</span>
+          </h2>
+          <p class="section-description">
+            Request a custom quote for your trip, event, or corporate
+            engagement.
+          </p>
         </div>
+        <div class="contact-grid">
+          <div class="contact-form-wrapper">
+            <form class="contact-form" id="contactForm">
+              <h3 class="form-title">Request a Quote</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName">Full Name *</label
+                  ><input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Your full name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email *</label
+                  ><input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your email"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone *</label
+                  ><input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+254 7XX XXX XXX"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="serviceType">Service *</label
+                  ><select id="serviceType" name="serviceType" required>
+                    <option value="">Select service</option>
+                    <option value="airport-transfer">Airport Transfer</option>
+                    <option value="vip-transport">VIP Transport</option>
+                    <option value="corporate-travel">Corporate Travel</option>
+                    <option value="chauffeur">Chauffeur Service</option>
+                    <option value="group-travel">
+                      Group Travel â€“ Rosa Bus
+                    </option>
+                    <option value="car-hire">Car Hire â€“ Selfâ€‘Drive</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">Additional Details</label
+                ><textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Dates, destination, passengers..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-primary btn-submit">
+                <i class="fa-solid fa-paper-plane"></i> Send Inquiry
+              </button>
+            </form>
+          </div>
+          <div class="contact-info-wrapper">
+            <div class="contact-info-card">
+              <h3>Contact Information</h3>
+              <p>Reach out anytime â€“ we're here 24/7.</p>
+              <div class="contact-info-list">
+                <a href="tel:+25435108287" class="contact-info-item">
+                  <i class="fa-solid fa-phone contact-icon"></i>
+                  <div>
+                    <strong>Phone</strong>
+                    <span>+254 351 082 87</span>
+                  </div>
+                </a>
+                <a
+                  href="https://wa.me/25435108287"
+                  target="_blank"
+                  rel="noopener"
+                  class="contact-info-item"
+                >
+                  <i
+                    class="fa-brands fa-whatsapp contact-icon whatsapp-icon"
+                  ></i>
+                  <div>
+                    <strong>WhatsApp</strong>
+                    <span>+254 351 082 87</span>
+                  </div>
+                </a>
+                <a
+                  href="mailto:shafitrides@gmail.com"
+                  class="contact-info-item"
+                >
+                  <i class="fa-solid fa-envelope contact-icon"></i>
+                  <div>
+                    <strong>Email</strong>
+                    <span>shafitrides@gmail.com</span>
+                  </div>
+                </a>
+                <div class="contact-info-item">
+                  <i class="fa-solid fa-location-dot contact-icon"></i>
+                  <div>
+                    <strong>Location</strong>
+                    <span>Nairobi, Kenya</span>
+                  </div>
+                </div>
+                <div class="contact-info-item">
+                  <i class="fa-solid fa-clock contact-icon"></i>
+                  <div>
+                    <strong>Hours</strong>
+                    <span>Monday â€“ Sunday: 24 Hours</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="#home" class="nav-logo">
-                        <img src="image/shafit_logo.png" alt="Shafit Rides – Luxury Transportation" class="nav-logo-img">
-                    </a>
-                    <p>Premium executive transportation in Nairobi. Luxury. Comfort. Trust.</p>
-                    <div class="footer-socials">
-                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
-                        <a href="https://wa.me/254713523897" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-                    </div>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#car-hire">Car Hire</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="#services">Airport Transfers</a></li>
-                        <li><a href="#services">VIP Transport</a></li>
-                        <li><a href="#services">Corporate Travel</a></li>
-                        <li><a href="#services">Chauffeur</a></li>
-                        <li><a href="#car-hire">Self‑Drive</a></li>
-                    </ul>
-                </div>
-                <div class="footer-newsletter">
-                    <h4>Stay Updated</h4>
-                    <p>Subscribe for exclusive offers.</p>
-                    <form class="newsletter-form" id="newsletterForm">
-                        <input type="email" placeholder="Your email" required>
-                        <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
-                    </form>
-                </div>
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo">
+              <img
+                src="image/shafit_logo.png"
+                alt="Shafit Rides â€“ Luxury Transportation"
+                class="nav-logo-img"
+              />
+            </a>
+            <p>
+              Premium executive transportation in Nairobi. Luxury. Comfort.
+              Trust.
+            </p>
+            <div class="footer-socials">
+              <a href="#" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="X"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a
+                href="https://wa.me/25435108287"
+                target="_blank"
+                rel="noopener"
+                aria-label="WhatsApp"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></a>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; <span id="currentYear"></span> Shafit Rides. All rights reserved. | Every Journey, Elevated.</p>
-            </div>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#car-hire">Car Hire</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Airport Transfers</a></li>
+              <li><a href="#services">VIP Transport</a></li>
+              <li><a href="#services">Corporate Travel</a></li>
+              <li><a href="#services">Chauffeur</a></li>
+              <li><a href="#car-hire">Selfâ€‘Drive</a></li>
+            </ul>
+          </div>
+          <div class="footer-newsletter">
+            <h4>Stay Updated</h4>
+            <p>Subscribe for exclusive offers.</p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" placeholder="Your email" required />
+              <button type="submit">
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </form>
+          </div>
         </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="currentYear"></span> Shafit Rides. All rights
+            reserved. | Every Journey, Elevated.
+          </p>
+        </div>
+      </div>
     </footer>
 
     <!-- Floating buttons -->
-    <a href="https://wa.me/254713523897" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+    <a
+      href="https://wa.me/25435108287"
+      target="_blank"
+      rel="noopener"
+      class="whatsapp-float"
+      aria-label="Chat on WhatsApp"
+      ><i class="fa-brands fa-whatsapp"></i
+    ></a>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-chevron-up"></i>
+    </button>
 
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // --- Hamburger menu toggle ---
-            const hamburger = document.getElementById('hamburger');
-            const navMenu = document.getElementById('navMenu');
-            const navLinks = navMenu ? navMenu.querySelectorAll('.nav-link') : [];
+      document.addEventListener("DOMContentLoaded", function () {
+        // --- Hamburger menu toggle ---
+        const hamburger = document.getElementById("hamburger");
+        const navMenu = document.getElementById("navMenu");
+        const navLinks = navMenu ? navMenu.querySelectorAll(".nav-link") : [];
 
-            if (hamburger && navMenu) {
-                hamburger.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                    const isActive = navMenu.classList.toggle('active');
-                    hamburger.classList.toggle('active');
-                    hamburger.setAttribute('aria-expanded', isActive);
-                });
+        if (hamburger && navMenu) {
+          hamburger.addEventListener("click", function (e) {
+            e.stopPropagation();
+            const isActive = navMenu.classList.toggle("active");
+            hamburger.classList.toggle("active");
+            hamburger.setAttribute("aria-expanded", isActive);
+          });
 
-                navLinks.forEach(link => {
-                    link.addEventListener('click', function() {
-                        navMenu.classList.remove('active');
-                        hamburger.classList.remove('active');
-                        hamburger.setAttribute('aria-expanded', 'false');
-                    });
-                });
-
-                document.addEventListener('click', function(e) {
-                    if (navMenu.classList.contains('active')) {
-                        const isClickInside = navMenu.contains(e.target) || hamburger.contains(e.target);
-                        if (!isClickInside) {
-                            navMenu.classList.remove('active');
-                            hamburger.classList.remove('active');
-                            hamburger.setAttribute('aria-expanded', 'false');
-                        }
-                    }
-                });
-            }
-
-            // --- Back to top button ---
-            const backToTop = document.getElementById('backToTop');
-            if (backToTop) {
-                window.addEventListener('scroll', function() {
-                    if (window.scrollY > 400) {
-                        backToTop.classList.add('show');
-                    } else {
-                        backToTop.classList.remove('show');
-                    }
-                });
-                backToTop.addEventListener('click', function() {
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                });
-            }
-
-            // --- Current year in footer ---
-            const yearSpan = document.getElementById('currentYear');
-            if (yearSpan) {
-                yearSpan.textContent = new Date().getFullYear();
-            }
-
-            // --- FAQ toggle ---
-            const faqQuestions = document.querySelectorAll('.faq-question');
-            faqQuestions.forEach(btn => {
-                btn.addEventListener('click', function() {
-                    const expanded = this.getAttribute('aria-expanded') === 'true' ? false : true;
-                    this.setAttribute('aria-expanded', expanded);
-                });
+          navLinks.forEach((link) => {
+            link.addEventListener("click", function () {
+              navMenu.classList.remove("active");
+              hamburger.classList.remove("active");
+              hamburger.setAttribute("aria-expanded", "false");
             });
+          });
+
+          document.addEventListener("click", function (e) {
+            if (navMenu.classList.contains("active")) {
+              const isClickInside =
+                navMenu.contains(e.target) || hamburger.contains(e.target);
+              if (!isClickInside) {
+                navMenu.classList.remove("active");
+                hamburger.classList.remove("active");
+                hamburger.setAttribute("aria-expanded", "false");
+              }
+            }
+          });
+        }
+
+        // --- Back to top button ---
+        const backToTop = document.getElementById("backToTop");
+        if (backToTop) {
+          window.addEventListener("scroll", function () {
+            if (window.scrollY > 400) {
+              backToTop.classList.add("show");
+            } else {
+              backToTop.classList.remove("show");
+            }
+          });
+          backToTop.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        }
+
+        // --- Current year in footer ---
+        const yearSpan = document.getElementById("currentYear");
+        if (yearSpan) {
+          yearSpan.textContent = new Date().getFullYear();
+        }
+
+        // --- FAQ toggle ---
+        const faqQuestions = document.querySelectorAll(".faq-question");
+        faqQuestions.forEach((btn) => {
+          btn.addEventListener("click", function () {
+            const expanded =
+              this.getAttribute("aria-expanded") === "true" ? false : true;
+            this.setAttribute("aria-expanded", expanded);
+          });
         });
+      });
     </script>
-</body>
+  </body>
 </html>
+
