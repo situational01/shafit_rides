@@ -184,7 +184,7 @@
   const socialLinks = {
     instagram: 'https://www.instagram.com/shafitrides/',
     facebook: 'https://www.facebook.com/profile.php?id=61598325902213',
-    tiktok: '',
+    tiktok: 'https://www.tiktok.com/@shafitrides?lang=en',
     linkedin: ''
   };
   document.querySelectorAll('[data-social]').forEach(link => {
