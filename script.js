@@ -182,8 +182,8 @@
 
   // Insert the complete profile URLs here when accounts are ready.
   const socialLinks = {
-    instagram: '',
-    facebook: '',
+    instagram: 'https://www.instagram.com/shafitrides/',
+    facebook: 'https://www.facebook.com/profile.php?id=61598325902213',
     tiktok: '',
     linkedin: ''
   };
