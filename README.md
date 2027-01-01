@@ -1,4 +1,4 @@
-# Shafit Rides — website launch package
+﻿# Shafit Rides — website launch package
 
 An original, responsive black-and-gold (#FFD700) website with locally hosted Poppins typography, the existing five main pages, and the supplied supporting pages. It uses plain HTML, CSS and JavaScript; no build system, external JavaScript, database, paid font service or API keys are needed.
 
@@ -24,7 +24,7 @@ Then open http://localhost:8000. A web server is recommended for the clipboard f
 - The homepage quick quote form passes service, pickup and destination to the contact page. Service and vehicle enquiry links select the matching option.
 - The quote page validates required inputs, prepares an email draft via the customer's email application, and supports copying the enquiry. It does **not** send emails automatically or store visitor details. No live booking, online payment or backend is configured.
 - Existing contact email: `shafitrides@gmail.com`. Confirm that it is active.
-- Existing WhatsApp link: `https://wa.me/25435108287`. **Verify the number before public launch**: it appears one digit shorter than the usual Kenyan mobile format. Replace all occurrences across the HTML files if it is incorrect. Do not invent a missing digit.
+- WhatsApp link: `https://wa.me/254735108287`. Display number: `+254 735 108 287`.
 - Photographs are locally stored representative stock/category images, supplemented by AI-generated airport-welcome and safari illustrations. None are verified photographs of the company's actual fleet, staff, or premises. Replace with company-owned photos when available and retain required credits for the photographs you keep.
 - The requested NTSA-compliant and insured fleet, KPSGA-certified safari guides, 24/7 monitored dispatch center and four airport-transfer benefits are included as business-provided claims. Confirm they are accurate and currently offered before publication. Flight tracking describes the service, not a flight-radar integration into this static site. Other differentiators describe itinerary and service-planning options rather than guarantees.
 - Font license notices are included in `assets/`. The supplied photography credits page is included; mandatory CC BY-SA photo attributions also remain as expandable notes on the pages showing those images. Additional photo source links are listed below.
